@@ -106,6 +106,14 @@ will also be posted to URL that is used for tracking status.
 
 ## What is assessed?
 
+Core competencies:
+* network management
+* service configuration
+* service management
+* service monitoring
+
+Specific tasks:
+
 * Pull public images from Docker Hub.
 * Build images from source.
 * Create overlay network for application services.
