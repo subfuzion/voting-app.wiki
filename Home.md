@@ -106,11 +106,14 @@ will also be posted to URL that is used for tracking status.
 
 ## What is assessed?
 
-* Pull public images from Docker Hub
-* Build images from source
-* Create overlay network for application services
-* Start services attached to specific overlay network
-* Start services with specific port mappings
-* Scale a service
+* Pull public images from Docker Hub.
+* Build images from source.
+* Create overlay network for application services.
+* Start services attached to specific overlay network.
+* Start services with specific port mappings.
+* Configure environment variable settings to customize service operation.
+* Scale a service.
 * Start containers in an interactive terminal session and ensure automatic cleanup.
+* View service logs.
+* Restart services.
 * Stop services.
