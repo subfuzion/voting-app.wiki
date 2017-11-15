@@ -54,3 +54,51 @@ has elapsed. The report will indicate all the tasks that were successfully
 completed within the allotted time. The report will be displayed to the user and
 will also be posted to URL that is used for tracking status.
 
+## Prerequisites
+
+* Docker version 17+
+* A clone of [this repo](https://github.com/subfuzion/docker-ucdavis-coursera) on your system.
+
+## Tasks
+
+1. Create a network for the application services.
+  * The network must be an `overlay` network.
+  * The network name must be `votenet`.
+
+1. Start the assessor service. The docker image is: `subfuzion/assessor`.
+  * The service must use the `votenet` network. If the overlay network `votenet` does not exist,
+    the service will not be able to be started. If the service is started without specifying
+    the `votenet` network, the assessor will report the failure and exit.
+
+1. Start the **database** service. The docker image is: `mongo:3.4`.
+  * The service must be named `database`.
+  * The service must use the `votenet` network.
+
+1. Start the **queue** service. The docker image is: `redis:3.2`.
+  * The service must be named `queue`.
+  * The service must use the `votenet` network.
+
+1. Start the **worker** service.
+  * Build the `worker` image from the repo subdirectory: `src/worker`.
+  * The image must be named `worker`.
+  * The service must be named `worker`.
+  * The service must use the `votenet` network.
+  * The service should be started with 2 replicas.
+
+1. Start the **vote** service.
+  * Build the `vote` image from the repo subdirectory: `src/vote`.
+  * The image must be named `vote`.
+  * The service must be named `vote`.
+  * The service must use the `votenet` network.
+  * The service must publish port 5000 on the local host mapped to internal port 3000.
+
+1. Run the **voter** app in a container. The docker image is: `subfuzion/voter`.
+  * The voter app must be run in an interactive terminal session.
+  * The environment variable PORT=5000 must be set for the container.
+  * Enter a vote (it doesn't matter what you choose).
+  * Get the vote results.
+
+1. Scale the worker service.
+  * Increase the replicas from 2 to 3.
+
+
