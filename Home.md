@@ -94,6 +94,7 @@ will also be posted to URL that is used for tracking status.
 
 1. Run the **voter** app in a container. The docker image is: `subfuzion/voter`.
    * The voter app must be run in an interactive terminal session.
+   * Ensure the container will be automatically removed when the container exits.
    * The environment variable `PORT=5000` must be set for the container.
    * Enter a vote (it doesn't matter what you choose).
    * Get the vote results.
@@ -101,4 +102,15 @@ will also be posted to URL that is used for tracking status.
 1. Scale the worker service.
    * Increase the replicas from `2` to `3`.
 
+1. Stop the `voter` container.
 
+## What is assessed?
+
+* Pull public images from Docker Hub
+* Build images from source
+* Create overlay network for application services
+* Start services attached to specific overlay network
+* Start services with specific port mappings
+* Scale a service
+* Start containers in an interactive terminal session and ensure automatic cleanup.
+* Stop services.
