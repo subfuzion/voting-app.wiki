@@ -102,6 +102,8 @@ will also be posted to URL that is used for tracking status.
 1. Scale the worker service.
    * Increase the replicas from `2` to `3`.
 
+1. Add the log tasks.
+
 1. Stop the `voter` container.
 
 ## What is assessed?
