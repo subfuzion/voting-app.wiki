@@ -10,6 +10,8 @@ ability to handle fairly sophisticated, real-world devops tasks using Docker.
 
 ### Application Architecture
 
+
+
 The application consists of the following:
 
  * Voter - this is the client application that users use to cast votes.
