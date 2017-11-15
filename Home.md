@@ -10,7 +10,7 @@ ability to handle fairly sophisticated, real-world devops tasks using Docker.
 
 ### Application Architecture
 
-
+![Voting app architecture](https://raw.githubusercontent.com/subfuzion/docker-ucdavis-coursera/master/images/voting-app-architecture.png)
 
 The application consists of the following:
 
