@@ -83,22 +83,22 @@ will also be posted to URL that is used for tracking status.
    * The image must be named `worker`.
    * The service must be named `worker`.
    * The service must use the `votenet` network.
-   * The service should be started with 2 replicas.
+   * The service should be started with `2` replicas.
 
 1. Start the **vote** service.
    * Build the `vote` image from the repo subdirectory: `src/vote`.
    * The image must be named `vote`.
    * The service must be named `vote`.
    * The service must use the `votenet` network.
-   * The service must publish port 5000 on the local host mapped to internal port 3000.
+   * The service must publish port `5000` on the local host mapped to internal port `3000`.
 
 1. Run the **voter** app in a container. The docker image is: `subfuzion/voter`.
    * The voter app must be run in an interactive terminal session.
-   * The environment variable PORT=5000 must be set for the container.
+   * The environment variable `PORT=5000` must be set for the container.
    * Enter a vote (it doesn't matter what you choose).
    * Get the vote results.
 
 1. Scale the worker service.
-   * Increase the replicas from 2 to 3.
+   * Increase the replicas from `2` to `3`.
 
 
