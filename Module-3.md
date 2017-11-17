@@ -13,9 +13,9 @@ In this module we cover a number of important concerns, such as
 
 [Objectives](#objectives)
 
-[Tasks](#tasks)
+[Discussion](#discussion)
 
-[Assessment](#assessment)
+[Tasks](#tasks)
 
 
 ## Objectives
@@ -23,9 +23,9 @@ In this module we cover a number of important concerns, such as
 See [[Module 3 Objectives| Course-Modules#module-3]].
 
 
-## Discussion Topics
+## Discussion
 
-Discussion prompts for student group chat:
+Weekly group chat discussion topics:
 
  * 
 
@@ -66,37 +66,4 @@ Explain the requirements to be able to publish the Dockerfile
 #### Remove images from the host
 
     $ docker image rm
-
-## Assessment
-
-#### Use volumes to store container data on the host so it persists between container restarts
-* 
-  - [ ] 
-  - [ ] 
-  - [ ] 
-  - [ ] 
-
-
-#### Build a custom image
-* 
-  - [ ] 
-  - [ ] 
-  - [ ] 
-  - [ ] 
-
-
-#### Apply tags to an image
-* 
-  - [ ] 
-  - [ ] 
-  - [ ] 
-  - [ ] 
-
-
-#### Use various image management commands to list, publish, and remove images
-* 
-  - [ ] 
-  - [ ] 
-  - [ ] 
-  - [ ] 
 
