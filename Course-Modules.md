@@ -1,3 +1,8 @@
+The course is divided into modules described here. Each of these modules builds
+on the skills acquired working with the Voting App. The last module presents the
+final project. Completion of the final project demonstrates successful achievement
+of the skills taught and objectives stated for this introductory course to Docker.
+
 ## Contents
 
 [Module 1](#Module-1)
