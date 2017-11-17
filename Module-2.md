@@ -28,6 +28,13 @@ performs as expected.
 See [[Module 2 Objectives| Course-Modules#module-2]].
 
 
+## Discussion Topics
+
+Discussion prompts for student group chat:
+
+ * 
+
+
 ## Tasks
 
 #### Create a bridge network for container communication
