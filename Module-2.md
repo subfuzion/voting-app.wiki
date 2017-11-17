@@ -18,7 +18,7 @@ performs as expected.
 
 [Objectives](#objectives)
 
-[Discussion](#discussion)
+[Group Discussion](#group-discussion)
 
 [Tasks](#tasks)
 
@@ -28,7 +28,7 @@ performs as expected.
 See [[Module 2 Objectives| Course-Modules#module-2]].
 
 
-## Discussion
+## Group Discussion
 
 Weekly group chat discussion topics:
 
