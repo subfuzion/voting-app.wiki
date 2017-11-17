@@ -3,9 +3,15 @@ using two common open source projects for data storage, Redis and Mongo.
 
 ## Contents
 
+[Objectives](#objectives)
+
 [Tasks](#tasks)
 
 [Assessment](#assessment)
+
+## Objectives
+
+See [[Module 1 Objectives| Course-Modules#module-1]].
 
 ## Tasks
 
