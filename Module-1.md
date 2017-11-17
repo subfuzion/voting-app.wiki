@@ -13,7 +13,7 @@ using two common open source projects for data storage, Redis and Mongo.
 
 Run in detached (`-d` | `--detach` | `-d=true`) mode. Name the container `queue`.
 
-    $ docker run -d --name queue redis
+    $ docker run -d --name=queue redis
 
 #### View logs for the queue container
 
@@ -51,6 +51,44 @@ You can even run the command to start a shell session inside the container:
 
 Either of the above techniques can be used to manually inspect, test, and
 diagnose a container.
+
+#### Reinforce the skills using a Mongo database container.
+
+    $ docker run -d --name=database mongo
+
+#### List the running containers on the system
+
+    $ docker ps
+    $ docker container ls
+
+#### Stop the containers
+
+    $ docker stop queue
+    $ docker stop database
+
+#### Explain difference between stopped and removed
+
+    $ docker container ls -a
+
+#### Show how to remove the containers
+
+    $ docker rm queue
+    $ docker rm database
+
+#### Show how to stop and remove containers in one step
+
+    $ docker rm -f <container>
+
+#### Show how to kill a container
+
+    $ docker kill <container>
+
+##### Discuss signals and how the kill command actually works
+
+    $ docker kill -s KILL <container>
+
+Discuss issues regarding why the container process might not actually be able
+to receive signals. See [here](https://docs.docker.com/engine/reference/commandline/kill/#extended-description).
 
 ## Assessment
 
