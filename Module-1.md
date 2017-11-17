@@ -12,6 +12,8 @@ using two common open source projects for data storage, Redis and Mongo.
 
 [Tasks](#tasks)
 
+[Assessment](#assessment)
+
 
 ## Objectives
 
@@ -107,3 +109,14 @@ diagnose a container.
 Discuss issues regarding why the container process might not actually be able
 to receive signals. See [here](https://docs.docker.com/engine/reference/commandline/kill/#extended-description).
 
+## Assessment
+
+#### Demonstrate a basic understanding of the history and benefits of Docker
+
+#### Identify the types of problems that Docker can help with
+
+#### Check a running container's status and resource usage metrics
+
+#### View the logs of a running container
+
+#### Run a command inside a running container
