@@ -112,5 +112,7 @@ discuss troubleshooting strategies.
 
  * Complete the final project.
 
+#### Details
+
 See [[here | Module 4]]
 
