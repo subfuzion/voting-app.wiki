@@ -8,7 +8,7 @@ using two common open source projects for data storage, Redis and Mongo.
 
 [Objectives](#objectives)
 
-[Discussion](#discussion)
+[Group Discussion](#group-discussion)
 
 [Tasks](#tasks)
 
@@ -17,7 +17,7 @@ using two common open source projects for data storage, Redis and Mongo.
 
 See [[Module 1 Objectives| Course-Modules#module-1]].
 
-## Discussion
+## Group Discussion
 
 Weekly group chat discussion topics:
 
