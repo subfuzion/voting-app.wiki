@@ -1,10 +1,8 @@
 [[Home]]
 
-[[Module 1]]
-
-[[Module 2]]
-
-[[Module 3]]
-
-[[Module 4]]
- * [[Final Project]]
+[[Module Overview]]
+  * [[Module 1]]
+  * [[Module 2]]
+  * [[Module 3]]
+  * [[Module 4]]
+    * [[Final Project]]
