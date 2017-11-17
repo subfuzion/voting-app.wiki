@@ -4,15 +4,22 @@
 
 #### Overview
 
-In this module we will dive right into running containers for background services.
-We will use two popular services used to provide data storage support for many
-applications: [Redis](https://redis.io/) and [MongoDB](https://www.mongodb.com/).
+In this module we will introduce Docker and discuss a bit of its history and
+the benefits it offers modern developers.
 
-We will cover the basics of starting, inspecting, monitoring, stopping and removing
+Next we will introduce the application and the individual services that compose
+it that will be used during the course for becoming acquainted with Docker.
+
+We will then dive into running containers for background services. We will
+leverage two popular services used to provide data storage support for many
+applications ([Redis](https://redis.io/) and [MongoDB](https://www.mongodb.com/))
+and cover the basics of starting, inspecting, monitoring, stopping and removing
 containers.
 
 #### Objectives:
 
+ * Demonstrate a basic understanding of the history and benefits of Docker.
+ * Identify the types of problems that Docker can help with.
  * Start, stop, and remove containers that run in the background.
  * Check a running container's status and resource usage metrics.
  * View the logs of a running container.
@@ -74,7 +81,11 @@ cover image tags and image management commands.
 
 #### Overview
 
+In this module we summarize the skills taught in this course, review the Voting App
+architecture, and discuss the tasks that will be involved in completing the final project.
+
 #### Objectives:
 
- 
+ * Complete the final project.
+
 
