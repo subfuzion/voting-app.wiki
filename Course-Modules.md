@@ -1,4 +1,15 @@
-### [[Module 1]]
+## Contents
+
+[Module 1](#Module-1)
+
+[Module 2](#Module-2)
+
+[Module 3](#Module-3)
+
+[Module 4](#Module-4)
+
+
+## [[Module 1]]
 
 #### Overview
 
@@ -23,7 +34,7 @@ containers.
  * View the logs of a running container.
  * Run a command inside a running container.
 
-### [[Module 2]]
+## [[Module 2]]
 
 #### Overview
 
@@ -56,7 +67,7 @@ run the client application that will connect to the API service.
  * Publish and map ports to the container's host.
  * Start, stop, and remove an interactive container connected to a terminal.
 
-### [[Module 3]]
+## [[Module 3]]
 
 #### Overview
 
@@ -74,7 +85,7 @@ cover image tags and image management commands.
  * Apply tags to an image.
  * Use various image management commands to list, publish, and remove images.
 
-### [[Module 4]]
+## [[Module 4]]
 
 #### Overview
 
