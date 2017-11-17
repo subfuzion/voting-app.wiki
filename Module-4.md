@@ -6,7 +6,7 @@ various services properly, leveraging the skills acquired in the previous module
 
 [Objectives](#objectives)
 
-[Discussion](#discussion)
+[Discussion](#group-discussion)
 
 [Tasks](#tasks)
 
@@ -16,7 +16,7 @@ various services properly, leveraging the skills acquired in the previous module
 See [[Module 4 Objectives| Course-Modules#module-4]].
 
 
-## Discussion
+## Group Discussion
 
 None.
 
