@@ -16,6 +16,12 @@ using two common open source projects for data storage, Redis and Mongo.
 
 See [[Module 1 Objectives| Course-Modules#module-1]].
 
+## Discussion Topics
+
+Discussion prompts for student group chat:
+
+ * 
+
 ## Tasks
 
 #### Start a Redis container as a background service.
