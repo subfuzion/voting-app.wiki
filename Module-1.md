@@ -1,11 +1,54 @@
-## Demonstrate a basic understanding of the history and benefits of Docker
+#### Demonstrate a basic understanding of the history and benefits of Docker
+* What are some of the foundational technologies that Docker is based on?
+  - [ ] FreeBSD jails
+  - [ ] chroot
+  - [ ] cgroups
+  - [ ] namespaces
+  - [ ] LXC
+  - [ ] All of the above
 
-## Identify the types of problems that Docker can help with
+* Why is isolation important?
+  - [ ] security
+  - [ ] protection against corruption
+  - [ ] performance
+  - [ ] Both a and b
 
-## Start, stop, and remove containers that run in the background
+#### Identify the types of problems that Docker can help with
+* 
+  - [ ] 
+  - [ ] 
+  - [ ] 
+  - [ ] 
 
-## Check a running container's status and resource usage metrics
 
-## View the logs of a running container
+#### Start, stop, and remove containers that run in the background
+* 
+  - [ ] 
+  - [ ] 
+  - [ ] 
+  - [ ] 
 
-## Run a command inside a running container
+
+#### Check a running container's status and resource usage metrics
+* 
+  - [ ] 
+  - [ ] 
+  - [ ] 
+  - [ ] 
+
+
+#### View the logs of a running container
+* 
+  - [ ] 
+  - [ ] 
+  - [ ] 
+  - [ ] 
+
+
+#### Run a command inside a running container
+* 
+  - [ ] 
+  - [ ] 
+  - [ ] 
+  - [ ] 
+
