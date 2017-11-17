@@ -1,8 +1,16 @@
 ## Contents
 
+[Objectives](#objectives)
+
 [Tasks](#tasks)
 
 [Assessment](#assessment)
+
+
+## Objectives
+
+See [[Module 2 Objectives| Course-Modules#module-2]].
+
 
 ## Tasks
 
