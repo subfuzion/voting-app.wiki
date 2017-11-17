@@ -8,19 +8,21 @@ using two common open source projects for data storage, Redis and Mongo.
 
 [Objectives](#objectives)
 
+[Discussion](#discussion)
+
 [Tasks](#tasks)
 
-[Assessment](#assessment)
 
 ## Objectives
 
 See [[Module 1 Objectives| Course-Modules#module-1]].
 
-## Discussion Topics
+## Discussion
 
-Discussion prompts for student group chat:
+Weekly group chat discussion topics:
 
- * What kind of need to students see for Docker in their own environment.
+ * How do students see using Docker?
+
 
 ## Tasks
 
@@ -104,60 +106,4 @@ diagnose a container.
 
 Discuss issues regarding why the container process might not actually be able
 to receive signals. See [here](https://docs.docker.com/engine/reference/commandline/kill/#extended-description).
-
-## Assessment
-
-#### Demonstrate a basic understanding of the history and benefits of Docker
-* What are some of the foundational technologies that Docker is based on?
-  - [ ] FreeBSD jails
-  - [ ] chroot
-  - [ ] cgroups
-  - [ ] namespaces
-  - [ ] LXC
-  - [ ] All of the above
-
-* Why is isolation important?
-  - [ ] Security
-  - [ ] Protection against corruption
-  - [ ] Performance
-  - [ ] Both a and b
-
-#### Identify the types of problems that Docker can help with
-* 
-  - [ ] Repeatable deployments
-  - [ ] Host independence
-  - [ ] Distribution
-  - [ ] All of the above
-
-
-#### Start, stop, and remove containers that run in the background
-* 
-  - [ ] 
-  - [ ] 
-  - [ ] 
-  - [ ] 
-
-
-#### Check a running container's status and resource usage metrics
-* 
-  - [ ] 
-  - [ ] 
-  - [ ] 
-  - [ ] 
-
-
-#### View the logs of a running container
-* 
-  - [ ] 
-  - [ ] 
-  - [ ] 
-  - [ ] 
-
-
-#### Run a command inside a running container
-* 
-  - [ ] 
-  - [ ] 
-  - [ ] 
-  - [ ] 
 
