@@ -86,7 +86,8 @@ cover image tags and image management commands.
 #### Overview
 
 In this final module, we summarize the skills taught in this course, review the Voting App
-architecture, and discuss the tasks that will be involved in completing the final project.
+architecture, discuss the tasks that will be involved in completing the final project, and
+discuss troubleshooting strategies.
 
 #### Objectives:
 
