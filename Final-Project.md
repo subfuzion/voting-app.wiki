@@ -1,5 +1,3 @@
-# Final Project
-
 The final project will utilize the skills you have acquired during this course with
 a practical application. The project consists of a number of services that must
 be configured and deployed as part of the voting application. While the voting
