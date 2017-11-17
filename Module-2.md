@@ -1,3 +1,19 @@
+In this module we will start three other types of containers:
+
+ * a worker container for processing the queue and storing votes to the database
+ * a container for hosting the voting API that serves as the frontend to the application
+ * a container for running the voting client application used to submit votes and query results
+   from the voting API
+
+We will discuss networking and demonstrate how to set up a user-defined `bridge` network
+that will allow the containers to be able to communicate with each other.
+
+We will reinforce knowledge about creating and using interactive containers (the client)
+and background services, and also reinforce monitoring and testing skills.
+
+We will introduce automated tests that can verify the application is configured correctly and
+performs as expected.
+
 ## Contents
 
 [Objectives](#objectives)
