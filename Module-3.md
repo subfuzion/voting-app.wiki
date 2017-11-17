@@ -13,7 +13,7 @@ In this module we cover a number of important concerns, such as
 
 [Objectives](#objectives)
 
-[Discussion](#discussion)
+[Group Discussion](#group-discussion)
 
 [Tasks](#tasks)
 
@@ -23,7 +23,7 @@ In this module we cover a number of important concerns, such as
 See [[Module 3 Objectives| Course-Modules#module-3]].
 
 
-## Discussion
+## Group Discussion
 
 Weekly group chat discussion topics:
 
