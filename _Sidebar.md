@@ -1,5 +1,5 @@
 [[Home]]
 
-[[Modules]]
+[[Course Modules]]
 
 [[Final Project]]
