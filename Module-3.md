@@ -27,11 +27,15 @@ See [[Module 3 Objectives| Course-Modules#module-3]].
 
 #### Create a bind mount
 
-Explain the benefit and main use cases for this.
+Explain the benefit and main use cases for a bind mount.
+
+    $ docker run -v $PWD:/root alpine sh
 
 #### Create a volume
 
 Explain the advantage over a bind mount.
+
+    $ docker run -v NAME:/path IMAGE CMD
 
 #### Create a Dockerfile
 
