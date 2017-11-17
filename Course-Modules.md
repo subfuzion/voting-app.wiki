@@ -41,7 +41,7 @@ containers.
 
 #### Details
 
-See [[here | Module 1]]
+See [[here | Module 1]].
 
 
 ## [[Module 2]]
@@ -79,7 +79,7 @@ run the client application that will connect to the API service.
 
 #### Details
 
-See [[here | Module 2]]
+See [[here | Module 2]].
 
 
 ## [[Module 3]]
@@ -102,7 +102,7 @@ cover image tags and image management commands.
 
 #### Details
 
-See [[here | Module 3]]
+See [[here | Module 3]].
 
 
 ## [[Module 4]]
@@ -115,9 +115,9 @@ discuss troubleshooting strategies.
 
 #### Objectives:
 
- * Complete the final project.
+ * Complete the [[Final Project]].
 
 #### Details
 
-See [[here | Module 4]]
+See [[here | Module 4]].
 
