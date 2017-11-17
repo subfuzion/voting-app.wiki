@@ -87,7 +87,7 @@ Specific tasks:
 
 * Pull public images from Docker Hub.
 * Build images from source.
-* Create overlay network for application services.
+* Create a network for application services.
 * Start services attached to specific overlay network.
 * Start services with specific port mappings.
 * Configure environment variable settings to customize service operation.
