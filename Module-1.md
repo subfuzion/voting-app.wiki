@@ -20,7 +20,7 @@ See [[Module 1 Objectives| Course-Modules#module-1]].
 
 Discussion prompts for student group chat:
 
- * 
+ * What kind of need to students see for Docker in their own environment.
 
 ## Tasks
 
