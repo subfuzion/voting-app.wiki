@@ -2,7 +2,7 @@
 
 #### Start containers using the user-defined network
 
-#### Push data to the message queue container and monitor all container logs to verify configuration and performance
+#### Manually test containers and monitor logs to verify performance
 
 #### Run automated tests that verify correct configuration and performance
 
