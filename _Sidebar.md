@@ -1,8 +1,9 @@
 [[Home]]
 
 [[Course Modules]]
-  * [[Course-Modules#module-1]]
-
-
+  * [[Module 1 | Course-Modules#module-1]]
+  * [[Module 2 | Course-Modules#module-2]]
+  * [[Module 3 | Course-Modules#module-3]]
+  * [[Module 4 | Course-Modules#module-4]]
 
 [[Final Project]]
