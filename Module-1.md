@@ -8,17 +8,17 @@
   - [ ] All of the above
 
 * Why is isolation important?
-  - [ ] security
-  - [ ] protection against corruption
-  - [ ] performance
+  - [ ] Security
+  - [ ] Protection against corruption
+  - [ ] Performance
   - [ ] Both a and b
 
 #### Identify the types of problems that Docker can help with
 * 
-  - [ ] 
-  - [ ] 
-  - [ ] 
-  - [ ] 
+  - [ ] Repeatable deployments
+  - [ ] Host independence
+  - [ ] Distribution
+  - [ ] All of the above
 
 
 #### Start, stop, and remove containers that run in the background
