@@ -4,9 +4,17 @@ various services properly, leveraging the skills acquired in the previous module
 
 ## Contents
 
+[Objectives](#objectives)
+
 [Tasks](#tasks)
 
 [Assessment](#assessment)
+
+
+## Objectives
+
+See [[Module 4 Objectives| Course-Modules#module-4]].
+
 
 ## Tasks
 
