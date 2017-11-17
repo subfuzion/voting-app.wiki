@@ -1,3 +1,6 @@
+In this module we will demonstrate and discuss various operations on containers
+using two common open source projects for data storage, Redis and Mongo.
+
 ## Contents
 
 [Tasks](#tasks)
@@ -6,6 +9,48 @@
 
 ## Tasks
 
+#### Start a Redis container as a background service.
+
+Run in detached (`-d` | `--detach` | `-d=true`) mode. Name the container `queue`.
+
+    $ docker run -d --name queue redis
+
+#### View logs for the queue container
+
+    $ docker logs queue
+
+##### Show how to follow ("tail") the logs
+
+Open another terminal and leave the following command running.
+
+    $ docker logs -f queue
+
+Enter `ctrl-c` in the terminal to exit the command.
+
+#### View stats for the queue container
+
+    $ docker stats queue
+
+#### Inspect Docker details about the container
+
+    $ docker inspect queue
+
+#### Run a command inside the running container
+
+You can run commands in the running command:
+
+    $ docker exec -t queue ls
+
+    $ docker exec -i -t queue redis-cli
+
+Mention that short flags like `-i` and `-t` can be combined: `-it`.
+
+You can even run the command to start a shell session inside the container:
+
+    $ docker exec -it queue sh
+
+Either of the above techniques can be used to manually inspect, test, and
+diagnose a container.
 
 ## Assessment
 
