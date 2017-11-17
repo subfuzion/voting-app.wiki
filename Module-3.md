@@ -23,6 +23,13 @@ In this module we cover a number of important concerns, such as
 See [[Module 3 Objectives| Course-Modules#module-3]].
 
 
+## Discussion Topics
+
+Discussion prompts for student group chat:
+
+ * 
+
+
 ## Tasks
 
 #### Create a bind mount
