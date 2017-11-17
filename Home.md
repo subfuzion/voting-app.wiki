@@ -4,7 +4,7 @@ Welcome to the course wiki!
 
 ### [[Module 1]]
 
-Module 1 will cover the following objectives:
+Objectives:
  * Start, stop, and remove a container that runs in the background.
  * Check a running container's status and resource usage metrics.
  * View the logs of a running container.
@@ -15,13 +15,17 @@ Module 1 will cover the following objectives:
 
 ### [[Module 2]]
 
-Module 2 
+Objectives:
+
 
 ### [[Module 3]]
 
-Module 3 
+Objectives:
+
 
 ### [[Module 4]]
 
-Module 4 
+Objectives:
+
+ 
 
