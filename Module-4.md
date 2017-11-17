@@ -6,9 +6,9 @@ various services properly, leveraging the skills acquired in the previous module
 
 [Objectives](#objectives)
 
-[Tasks](#tasks)
+[Discussion](#discussion)
 
-[Assessment](#assessment)
+[Tasks](#tasks)
 
 
 ## Objectives
@@ -16,10 +16,11 @@ various services properly, leveraging the skills acquired in the previous module
 See [[Module 4 Objectives| Course-Modules#module-4]].
 
 
+## Discussion
+
+None.
+
+
 ## Tasks
 
-* Complete the final project.
-
-## Assessment
-
-See [[Final Project]].
+* Complete the [[Final Project]].
