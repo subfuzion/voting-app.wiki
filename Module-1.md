@@ -1,4 +1,7 @@
-In this module we will demonstrate and discuss various operations on containers
+In this module we provide a brief background on Docker and explain its benefits and the
+types of problem it is intended to solve.
+
+Then we will demonstrate and discuss various operations on containers
 using two common open source projects for data storage, Redis and Mongo.
 
 ## Contents
