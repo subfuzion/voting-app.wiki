@@ -6,7 +6,7 @@ various services properly, leveraging the skills acquired in the previous module
 
 [Objectives](#objectives)
 
-[Discussion](#group-discussion)
+[Group Discussion](#group-discussion)
 
 [Tasks](#tasks)
 
