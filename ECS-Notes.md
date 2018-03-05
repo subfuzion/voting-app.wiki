@@ -40,13 +40,17 @@ By the end of this post the physical architecture will look like this:
 
 You can follow the instructions for using Docker to run the full [Voting App] on your own computer.
 There is nothing you need to install except [Docker] itself, such as [Docker for Mac] and
-[Docker for Windows]. That's the beauty of the Docker container technology: you don't need to
+[Docker for Windows].
+
+That's the beauty of the Docker container technology: you don't need to
 install Node.js, Redis, or MongoDB at all, let alone the specific versions needed for this
 application to work, just so you can test drive the application (or hack on it if you want to
 clone the [Voting App] repo).
 
 To deploy the application to the cloud and leverage Amazon's Elastic Container Service, we will perform
-the following tasks:
+the following administrative tasks. The beauty of Fargate technology is that you don't need to
+provision and manager a cluster of machines; instead, you will declare the topological relationships
+of your services and how you want them to perform.
 
 1. Create a MongoDB cluster using Atlas
 2. Build our service images and push them to AWS ECS
