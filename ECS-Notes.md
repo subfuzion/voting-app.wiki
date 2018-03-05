@@ -45,9 +45,20 @@ The following command will create the initial stack with the essential cluster r
 
 ## Build the app images and push to the `voteapp` repo.
 
+Save the repo root in an environment variable for the next steps.
+
+    $ VOTEAPP_ROOT=$PWD
+
+### Build the worker service image
+
+    $ cd $VOTEAPP_ROOT/src/worker
+    $ docker build -t worker .
+    $ docker tag worker 654814900965.dkr.ecr.us-east-1.amazonaws.com/worker
+    $ docker push 654814900965.dkr.ecr.us-east-1.amazonaws.com/worker
+
 ### Build the voteapi service image
 
-    $ cd src/vote
+    $ cd $VOTEAPP_ROOT/src/vote
     $ docker build -t voteapi .
     $ docker tag voteapi 654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapi
     $ docker push 654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapi
