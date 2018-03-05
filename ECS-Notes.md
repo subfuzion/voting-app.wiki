@@ -1,14 +1,18 @@
 AWS ECS DEMO
 
-## Notes / Helpful links
+## Overview
 
-https://github.com/subfuzion/docker-voting-app-nodejs
+This post walks through deploying the Node.js version of the classic Docker [Voting App] to
+AWS ECS using Fargate, leveraging [AWS CloudFormation](https://aws.amazon.com/cloudformation)
+templates from [Nathan Peck's blog series] thatdeploys a socket.io chat app.
 
-https://medium.com/containers-on-aws/building-a-socket-io-chat-app-and-deploying-it-using-aws-fargate-86fd7cbce13f
+The Voting App comprises several services, as shown in the following diagram:
 
-https://medium.com/containers-on-aws/scaling-a-realtime-chat-app-on-aws-using-socket-io-redis-and-aws-fargate-4ed63fb1b681
+![Voting App diagram](https://raw.githubusercontent.com/subfuzion/docker-ucdavis-coursera/master/images/voting-app-architecture.png)
 
-https://node.university/blog/978472/aws-ecs-containers
+
+
+
 
 ## Mongo Atlas
 
@@ -100,6 +104,14 @@ aws cloudformation deploy --stack-name worker --template-file=aws/worker.yml --p
 ```
 aws cloudformation deploy --stack-name voteapi --template-file=aws/voteapi.yml --parameter-overrides ServiceName=voteapi ImageUrl=654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapi:latest ContainerPort=3000 DesiredCount=1 MongoUri="mongodb+srv://USER:SECRET@voteapp-cluster-pg5mx.mongodb.net"
 ```
+
+
+## Notes / Helpful links
+
+[Voting App]: https://github.com/subfuzion/docker-voting-app-nodejs
+
+[Nathan Peck's blog series]: https://medium.com/containers-on-aws/building-a-socket-io-chat-app-and-deploying-it-using-aws-fargate-86fd7cbce13f
+
 
 
 
