@@ -75,7 +75,7 @@ aws cloudformation deploy --stack-name mongo --template-file=aws/mongo.yml
 aws cloudformation deploy --stack-name redis --template-file=aws/redis.yml
 ```
 
-## Deploy workder stack
+## Deploy worker stack
 
 ```
 aws cloudformation deploy --stack-name worker --template-file=aws/worker.yml --parameter-overrides ServiceName=worker ImageUrl=654814900965.dkr.ecr.us-east-1.amazonaws.com/worker MongoUri="mongodb+srv://dba:Secret99@voteapp-cluster-pg5mx.mongodb.net"
