@@ -4,8 +4,7 @@ AWS ECS DEMO
 
 This post walks through deploying the Node.js version of the classic Docker [Voting App] to
 AWS ECS using [Fargate]. Fargate saves us the trouble of having to manage EC2 instances; instead,
-we can focus on our application services by packaging them as Docker images and pushing them to the [Amazon Elastic Container Registry]. We will leverage [AWS CloudFormation] templates from [Nathan Peck's blog series] to configure the resources for the application and the task definitions for our containers. ([Nathan] also
-provided the suggestion to use Atlas and other feedback on this post.)
+we can focus on our application services by packaging them as Docker images and pushing them to the [Amazon Elastic Container Registry]. We will leverage [AWS CloudFormation] templates from [Nathan Peck's blog series] to configure the resources for the application and the task definitions for our containers.
 
 The application architecture at a high level looks like this:
 
@@ -18,7 +17,8 @@ The application architecture at a high level looks like this:
 * **Database** - the MongoDB service.
 
 In addition to ECS, we will also leverage two other services for this version of the Voting App:
-[Amazon ElastiCache] for Redis for message queuing and [MongoDB Atlas] for data storage and queries.
+[Amazon ElastiCache] for Redis for message queuing and [MongoDB Atlas] for data storage and queries.(Thanks [Nathan] for making the suggestion to use Atlas and providing other feedback on this post!)
+
 
 
 ## Tasks
