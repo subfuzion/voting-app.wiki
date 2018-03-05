@@ -17,8 +17,7 @@ The application architecture at a high level looks like this:
 * **Database** - the MongoDB service.
 
 In addition to ECS, we will also leverage two other services for this version of the Voting App:
-[Amazon ElastiCache] for Redis for message queuing and [MongoDB Atlas] for data storage and queries.(Thanks [Nathan] for making the suggestion to use Atlas and providing other feedback on this post!)
-
+[Amazon ElastiCache] for Redis for message queuing and [MongoDB Atlas] for data storage and queries. (Thanks, [Nathan], for making the suggestion to jump start things by using Atlas and for providing other feedback on this post!)
 
 
 ## Tasks
