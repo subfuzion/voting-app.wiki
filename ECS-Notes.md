@@ -8,7 +8,7 @@ we can focus on our application services by packaging them as Docker images and 
 
 The application architecture at a high level looks like this:
 
-![Voting App diagram](https://raw.githubusercontent.com/subfuzion/docker-ucdavis-coursera/master/images/voting-app-architecture.png)
+![Voting App diagram](https://raw.githubusercontent.com/subfuzion/docker-ucdavis-coursera/master/images/voting-app-arch-1.png)
 
 * **Voter** - the client console application used to cast votes and query voting results.
 * **Vote** - the REST API to the back end. The voter application uses this API: when a vote is posted to the API, the service pushes it to a queue for subsequent, asynchronous processing; when a request is made for vote results, the service queries the database where votes are stored by workers processing the queue.
@@ -18,6 +18,10 @@ The application architecture at a high level looks like this:
 
 In addition to ECS, we will also leverage two other services for this version of the Voting App:
 [Amazon ElastiCache] for Redis for message queuing and [MongoDB Atlas] for data storage and queries. (Thanks, [Nathan], for making the suggestion to jump start things by using Atlas and for providing other feedback on this post!)
+
+By the end of this post the physical architecture will look like this:
+
+![Voting App diagram](https://raw.githubusercontent.com/subfuzion/docker-ucdavis-coursera/master/images/voting-app-arch-2.png)
 
 
 ## Tasks
