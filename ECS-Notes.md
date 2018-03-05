@@ -1,5 +1,6 @@
 AWS ECS DEMO
 
+## Notes / Helpful links
 
 https://github.com/subfuzion/docker-voting-app-nodejs
 
@@ -10,10 +11,12 @@ https://medium.com/containers-on-aws/scaling-a-realtime-chat-app-on-aws-using-so
 https://node.university/blog/978472/aws-ecs-containers
 
 
+## Steps
+
+###
 
 
-
-1. Get the ECR login for docker
+### Get the ECR login for docker
 
 aws ecr get-login --no-include-email --region us-east-1
 
@@ -29,9 +32,9 @@ docker build -t voteapp:latest .
 
 Get the repository URI that you create either with the cli or the console. Ex:
 
-654814900965.dkr.ecr.us-west-2.amazonaws.com/voteapp
+654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapp
 
-docker push 654814900965.dkr.ecr.us-west-2.amazonaws.com/voteapp:latest
+docker push 654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapp:latest
 
 5. Deploy basic cluster stack
 
@@ -39,7 +42,7 @@ aws cloudformation deploy --stack-name=production --template-file=aws/cluster.ym
 
 6. Deploy service stack
 
-aws cloudformation deploy --stack-name voteapp-stack --template-file=recipes/public-service.yml --parameter-overrides ServiceName=voteapp ImageUrl=654814900965.dkr.ecr.us-west-2.amazonaws.com/voteapp:latest ContainerPort=3000 DesiredCount=1
+aws cloudformation deploy --stack-name voteapp-stack --template-file=recipes/public-service.yml --parameter-overrides ServiceName=voteapp ImageUrl=654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapp:latest ContainerPort=3000 DesiredCount=1
 
 
 
