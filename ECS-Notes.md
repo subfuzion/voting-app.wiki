@@ -75,10 +75,16 @@ aws cloudformation deploy --stack-name mongo --template-file=aws/mongo.yml
 aws cloudformation deploy --stack-name redis --template-file=aws/redis.yml
 ```
 
-## Deploy service stacks
+## Deploy workder stack
 
 ```
-aws cloudformation deploy --stack-name voteapi-stack --template-file=aws/voteapi.yml --parameter-overrides ServiceName=voteapi ImageUrl=654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapi ContainerPort=3000 DesiredCount=1
+aws cloudformation deploy --stack-name worker --template-file=aws/worker.yml --parameter-overrides ServiceName=worker ImageUrl=654814900965.dkr.ecr.us-east-1.amazonaws.com/worker MongoUri="mongodb+srv://dba:Secret99@voteapp-cluster-pg5mx.mongodb.net"
+```
+
+## Deploy voteapi stack
+
+```
+aws cloudformation deploy --stack-name voteapi --template-file=aws/voteapi.yml --parameter-overrides ServiceName=voteapi ImageUrl=654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapi ContainerPort=3000 DesiredCount=1
 ```
 
 ## Mongo Atlas
