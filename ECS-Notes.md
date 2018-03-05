@@ -123,6 +123,25 @@ aws cloudformation deploy --stack-name worker --template-file=aws/worker.yml --p
 aws cloudformation deploy --stack-name voteapi --template-file=aws/voteapi.yml --parameter-overrides ServiceName=voteapi ImageUrl=654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapi:latest ContainerPort=3000 DesiredCount=1 MongoUri="mongodb+srv://USER:SECRET@voteapp-cluster-pg5mx.mongodb.net"
 ```
 
+## Try it out
+
+    $ cd $VOTEAPP_ROOT/src/voter
+
+    $ VOTE_API_URI=http://votea-Publi-HITZXMI6PWK9-1460364739.us-east-1.elb.amazonaws.com npm start vote
+    ? What do you like better? cats
+
+    $ VOTE_API_URI=http://votea-Publi-HITZXMI6PWK9-1460364739.us-east-1.elb.amazonaws.com npm start results
+    Total votes -> cats: 1, dogs: 0 ... CATS WIN!
+
+
+If you don't have Node installed, you can run the client using Docker:
+
+    $ cd $VOTEAPP_ROOT/src/voter
+    $ docker build -t voter .
+    $ alias voter='docker run -it --rm -e VOTE_API_URI=http://votea-Publi-HITZXMI6PWK9-1460364739.us-east-1.elb.amazonaws.com voter'
+
+    $ voter vote
+    $ voter results
 
 
 
