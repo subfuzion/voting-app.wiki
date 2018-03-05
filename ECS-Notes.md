@@ -13,12 +13,20 @@ https://node.university/blog/978472/aws-ecs-containers
 
 ## Steps
 
-###
+### Create a repo for the app on AWS ECR
 
+![ECR Get Started](https://raw.githubusercontent.com/subfuzion/docker-voting-app-nodejs/master/images/ecr-get-started.png)
+
+Click the Get Started button, then create a repo called `voteapp`. When finished, you should see something like the following:
+
+![voteapp repo created](https://github.com/subfuzion/docker-voting-app-nodejs/blob/master/images/ecr-create-repo.png?raw=true)
 
 ### Get the ECR login for docker
 
-aws ecr get-login --no-include-email --region us-east-1
+```
+$ aws ecr get-login --no-include-email --region us-east-1
+docker login -u AWS -p eyJwYXlsb2FkIjoicDRFMlQ5YVRWSlQwaFJMSWVSa0NKN01OSlpmNkxiR21OMURQeXFoZVl6QXdIQ2RTNk81c3JYZFBtUlhHTG5hZ2g1RDl6U...MH0= https://999999999999.dkr.ecr.us-east-1.amazonaws.com
+```
 
 2. Set ECR credentials for docker
 
