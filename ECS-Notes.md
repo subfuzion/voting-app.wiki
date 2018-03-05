@@ -40,7 +40,10 @@ By the end of this post the physical architecture will look like this:
 
 You can follow the instructions for using Docker to run the full [Voting App] on your own computer.
 There is nothing you need to install except [Docker] itself, such as [Docker for Mac] and
-[Docker for Windows].
+[Docker for Windows]. That's the beauty of the Docker container technology: you don't need to
+install Node.js, Redis, or MongoDB at all, let alone the specific versions needed for this
+application to work, just so you can test drive the application (or hack on it if you want to
+clone the [Voting App] repo).
 
 To deploy the application to the cloud and leverage Amazon's Elastic Container Service, we will perform
 the following tasks:
