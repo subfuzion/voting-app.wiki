@@ -3,14 +3,21 @@ AWS ECS DEMO
 ## Overview
 
 This post walks through deploying the Node.js version of the classic Docker [Voting App] to
-AWS ECS using Fargate, leveraging [AWS CloudFormation](https://aws.amazon.com/cloudformation)
-templates from [Nathan Peck's blog series] thatdeploys a socket.io chat app.
+AWS ECS using [Fargate]. Fargate saves us the trouble of having to manage EC2 instances; instead,
+we can focus on our application services by packaging them as Docker images and pushing them to the [Amazon Elastic Container Registry]. We will leverage [AWS CloudFormation] templates from [Nathan Peck's blog series] to configure the resources for the application and the task definitions for our containers.
 
-The Voting App comprises several services, as shown in the following diagram:
+For this version of the Voting App, in addition to ECS, we will also leverage [Amazon ElastiCache] for
+Redis and [MongoDB Atlas] services for data queuing and storage, respectively.
+
+The application architecture at a high level looks like this:
 
 ![Voting App diagram](https://raw.githubusercontent.com/subfuzion/docker-ucdavis-coursera/master/images/voting-app-architecture.png)
 
-
+Voter - the client console application used to cast votes and query voting results.
+Vote - the REST API to the back end. The voter application uses this API: when a vote is posted to the API, the service pushes it to a queue for subsequent, asynchronous processing; when a request is made for vote results, the service queries the database where votes are stored by workers processing the queue.
+Worker - watches the queue for votes and stores them in the database.
+Queue - the Redis service.
+Database - the MongoDB service.
 
 
 
@@ -106,12 +113,19 @@ aws cloudformation deploy --stack-name voteapi --template-file=aws/voteapi.yml -
 ```
 
 
-## Notes / Helpful links
 
-[Voting App]: https://github.com/subfuzion/docker-voting-app-nodejs
+
+[Amazon Elastic Container Registry]: https://aws.amazon.com/ecr/
+
+[Amazon ElastiCache]: https://aws.amazon.com/elasticache/
+
+[AWS CloudFormation]: https://aws.amazon.com/cloudformation
+
+[Fargate]: https://aws.amazon.com/fargate/
+
+[MongoDB Atlas]: https://www.mongodb.com/cloud/atlas
 
 [Nathan Peck's blog series]: https://medium.com/containers-on-aws/building-a-socket-io-chat-app-and-deploying-it-using-aws-fargate-86fd7cbce13f
 
-
-
+[Voting App]: https://github.com/subfuzion/docker-voting-app-nodejs
 
