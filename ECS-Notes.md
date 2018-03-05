@@ -64,4 +64,13 @@ aws cloudformation create-stack --stack-name mongo --template-body file://mongo.
 aws cloudformation deploy --stack-name voteapi-stack --template-file=recipes/voteapi.yml --parameter-overrides ServiceName=voteapi ImageUrl=654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapi ContainerPort=3000 DesiredCount=1
 ```
 
+## Mongo Atlas
+
+https://www.mongodb.com/cloud/atlas/pricing
+
+Select AWS us-east-1 (N. Virgina)
+
+Click the "Get Started Free" button. On the next page, make sure "M0" for free tier is selected. Name the cluster `voteapp`.
+
+
 
