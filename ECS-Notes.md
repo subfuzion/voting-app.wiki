@@ -11,9 +11,7 @@ https://medium.com/containers-on-aws/scaling-a-realtime-chat-app-on-aws-using-so
 https://node.university/blog/978472/aws-ecs-containers
 
 
-## Steps
-
-### Create a repo for the app on AWS ECR
+## Create a repo for the app on AWS ECR
 
 Go to the [ECS Repositories page](https://console.aws.amazon.com/ecs/home?region=us-east-1#/repositories).
 
@@ -27,7 +25,7 @@ At the Repositories page, click the "Create repository" button and create a new 
 ![voteapp repo created](https://github.com/subfuzion/docker-voting-app-nodejs/blob/master/images/ecr-create-repo.png?raw=true)
 
 
-### Get the ECR login for docker
+## Get the ECR login for docker
 
 As you can see from the previous image, steps 1 and 2 are required to ensure that you are logged into ECR. To make it easy to copy and paste, the steps are repeated below:
 
@@ -38,26 +36,27 @@ This command prints the `docker login` command for you with your credentials for
     $ docker login -u AWS -p ...
     Login Succeeded
 
+## Create the voteapp cluster
 
-3. Build an image
+The following command will create the initial stack with the essential cluster resources (security groups, roles, http load balancer, etc.).
 
-docker build -t voteapp:latest .
+    $ aws cloudformation deploy --stack-name=voteapp --template-file=aws/cluster.yml --capabilities=CAPABILITY_IAM
 
-4. Push to ECR
 
-Get the repository URI that you create either with the cli or the console. Ex:
+## Build the app images and push to the `voteapp` repo.
 
-654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapp
+### Build the voteapi service image
 
-docker push 654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapp:latest
+    $ cd src/vote
+    $ docker build -t voteapi .
+    $ docker tag voteapi 654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapi
+    $ docker push 654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapi
 
-5. Deploy basic cluster stack
 
-aws cloudformation deploy --stack-name=production --template-file=aws/cluster.yml --capabilities=CAPABILITY_IAM
+## Deploy service stacks
 
-6. Deploy service stack
-
-aws cloudformation deploy --stack-name voteapp-stack --template-file=recipes/public-service.yml --parameter-overrides ServiceName=voteapp ImageUrl=654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapp:latest ContainerPort=3000 DesiredCount=1
-
+```
+aws cloudformation deploy --stack-name voteapi-stack --template-file=recipes/voteapi.yml --parameter-overrides ServiceName=voteapi ImageUrl=654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapi ContainerPort=3000 DesiredCount=1
+```
 
 
