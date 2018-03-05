@@ -20,7 +20,17 @@ In addition to ECS, we will also leverage two other services for this version of
 [Amazon ElastiCache] for Redis for message queuing and [MongoDB Atlas] for data storage and queries.
 
 
+## Tasks
 
+You can follow the instructions for using Docker to run the [Voting App] on your own computer. To deploy
+the application to the cloud, we will perform the following tasks:
+
+1. Create a MongoDB cluster using Atlas
+2. Build our service images and push them to AWS ECS
+3. Deploy our basic stack using a CloudFormation template
+4. Deploy our Redis stack
+5. Deploy our ECS voteapi and worker containers.
+6. Cast a few votes and see query the results.
 
 ## Mongo Atlas
 
