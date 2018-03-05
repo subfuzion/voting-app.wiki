@@ -38,8 +38,12 @@ By the end of this post the physical architecture will look like this:
 
 ## Tasks
 
-You can follow the instructions for using Docker to run the [Voting App] on your own computer. To deploy
-the application to the cloud, we will perform the following tasks:
+You can follow the instructions for using Docker to run the full [Voting App] on your own computer.
+There is nothing you need to install except [Docker] itself, such as [Docker for Mac] and
+[Docker for Windows].
+
+To deploy the application to the cloud and leverage Amazon's Elastic Container Service, we will perform
+the following tasks:
 
 1. Create a MongoDB cluster using Atlas
 2. Build our service images and push them to AWS ECS
@@ -166,6 +170,12 @@ If you don't have Node installed, you can run the client using Docker:
 [Amazon ElastiCache]: https://aws.amazon.com/elasticache/
 
 [AWS CloudFormation]: https://aws.amazon.com/cloudformation
+
+[Docker]: https://docs.docker.com/install/
+
+[Docker for Mac]: https://docs.docker.com/docker-for-mac/install/
+
+[Docker for Windows]: https://docs.docker.com/docker-for-windows/install/
 
 [Fargate]: https://aws.amazon.com/fargate/
 
