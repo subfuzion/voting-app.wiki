@@ -42,7 +42,7 @@ You can follow the instructions for using Docker to run the full [Voting App] on
 There is nothing you need to install except [Docker] itself, such as [Docker for Mac] and
 [Docker for Windows].
 
-That's the beauty of the Docker container technology: you don't need to
+That's the beauty of Docker container technology: you don't need to
 install Node.js, Redis, or MongoDB at all, let alone the specific versions needed for this
 application to work, just so you can test drive the application (or hack on it if you want to
 clone the [Voting App] repo).
