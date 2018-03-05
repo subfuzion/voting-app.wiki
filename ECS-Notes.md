@@ -10,8 +10,8 @@ The application architecture at a high level looks like this:
 
 ![Voting App diagram](https://raw.githubusercontent.com/subfuzion/docker-ucdavis-coursera/master/images/voting-app-arch-1.png)
 
-* **Voter** - the client console application used to cast votes and query voting results.
-* **Vote** - the REST API to the back end. The voter application uses this API: when a vote is posted to the API, the service pushes it to a queue for subsequent, asynchronous processing; when a request is made for vote results, the service queries the database where votes are stored by workers processing the queue.
+* **Vote Client** - the console application used to cast votes and query voting results.
+* **Vote API** - the service hosting the REST API on the back end. The voter application uses this API: when a vote is posted to the API, the service pushes it to a queue for subsequent, asynchronous processing; when a request is made for vote results, the service queries the database where votes are stored by workers processing the queue.
 * **Worker** - watches the queue for votes and stores them in the database.
 * **Queue** - the Redis service.
 * **Database** - the MongoDB service.
