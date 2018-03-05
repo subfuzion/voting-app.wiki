@@ -52,16 +52,22 @@ The following command will create the initial stack with the essential cluster r
     $ docker tag voteapi 654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapi
     $ docker push 654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapi
 
-## Deploy data stacks
+## Deploy database stack
 
 ```
-aws cloudformation create-stack --stack-name mongo --template-body file://mongo.yml
+aws cloudformation deploy --stack-name mongo --template-file=aws/mongo.yml
+```
+
+## Deploy queue stack
+
+```
+aws cloudformation deploy --stack-name redis --template-file=aws/redis.yml
 ```
 
 ## Deploy service stacks
 
 ```
-aws cloudformation deploy --stack-name voteapi-stack --template-file=recipes/voteapi.yml --parameter-overrides ServiceName=voteapi ImageUrl=654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapi ContainerPort=3000 DesiredCount=1
+aws cloudformation deploy --stack-name voteapi-stack --template-file=aws/voteapi.yml --parameter-overrides ServiceName=voteapi ImageUrl=654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapi ContainerPort=3000 DesiredCount=1
 ```
 
 ## Mongo Atlas
