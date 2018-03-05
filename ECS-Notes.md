@@ -13,11 +13,20 @@ The application architecture at a high level looks like this:
 
 ![Voting App diagram](https://raw.githubusercontent.com/subfuzion/docker-ucdavis-coursera/master/images/voting-app-arch-1.png)
 
-* **Vote Client** - the console application used to cast votes and query voting results.
-* **Vote API** - the service hosting the REST API on the back end. The voter application uses this API: when a vote is posted to the API, the service pushes it to a queue for subsequent, asynchronous processing; when a request is made for vote results, the service queries the database where votes are stored by workers processing the queue.
-* **Worker** - watches the queue for votes and stores them in the database.
-* **Queue** - the Redis service.
-* **Database** - the MongoDB service.
+#### Vote Client
+The console application is used to cast votes and query voting results.
+
+#### Vote API
+Container instances of this service host the REST API on the back end. The voter application uses this API: when a vote is posted to the API, the service pushes it to a queue for subsequent, asynchronous processing; when a request is made for vote results, the service queries the database where votes are stored by workers processing the queue.
+
+#### Worker
+Container Instances of this service watch the queue for votes and store them in the database.
+
+#### Queue
+The hosted Redis service.
+
+#### Database
+The hosted MongoDB service.
 
 In addition to ECS, we will also leverage two other services for this version of the Voting App:
 [Amazon ElastiCache] for Redis for message queuing and [MongoDB Atlas] for data storage and queries. (Thanks, [Nathan], for making the suggestion to jump start things by using Atlas and for providing other feedback on this post!)
@@ -37,7 +46,7 @@ the application to the cloud, we will perform the following tasks:
 3. Deploy our basic stack using a CloudFormation template
 4. Deploy our Redis stack
 5. Deploy our ECS voteapi and worker containers.
-6. Cast a few votes and see query the results.
+6. Use the vote client app to cast a few votes and query the results.
 
 ## Mongo Atlas
 
