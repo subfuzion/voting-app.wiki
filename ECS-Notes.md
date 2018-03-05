@@ -10,6 +10,16 @@ https://medium.com/containers-on-aws/scaling-a-realtime-chat-app-on-aws-using-so
 
 https://node.university/blog/978472/aws-ecs-containers
 
+## Mongo Atlas
+
+Create a database.
+
+https://www.mongodb.com/cloud/atlas/pricing
+
+Select AWS us-east-1 (N. Virgina)
+
+Click the "Get Started Free" button. On the next page, make sure "M0" for free tier is selected. Name the cluster `voteapp`.
+
 
 ## Create a repo for the app on AWS ECR
 
@@ -65,6 +75,8 @@ Save the repo root in an environment variable for the next steps.
 
 ## Deploy database stack
 
+SKIP this step for now.
+
 ```
 aws cloudformation deploy --stack-name mongo --template-file=aws/mongo.yml
 ```
@@ -77,23 +89,17 @@ aws cloudformation deploy --stack-name redis --template-file=aws/redis.yml
 
 ## Deploy worker stack
 
+Replace USER and SECRET with the mongo user and secret for your Atlas database.
+
 ```
-aws cloudformation deploy --stack-name worker --template-file=aws/worker.yml --parameter-overrides ServiceName=worker ImageUrl=654814900965.dkr.ecr.us-east-1.amazonaws.com/worker MongoUri="mongodb+srv://dba:Secret99@voteapp-cluster-pg5mx.mongodb.net"
+aws cloudformation deploy --stack-name worker --template-file=aws/worker.yml --parameter-overrides ServiceName=worker ImageUrl=654814900965.dkr.ecr.us-east-1.amazonaws.com/worker DesiredCount=1 MongoUri="mongodb+srv://USER:SECRET@voteapp-cluster-pg5mx.mongodb.net"
 ```
 
 ## Deploy voteapi stack
 
 ```
-aws cloudformation deploy --stack-name voteapi --template-file=aws/voteapi.yml --parameter-overrides ServiceName=voteapi ImageUrl=654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapi ContainerPort=3000 DesiredCount=1
+aws cloudformation deploy --stack-name voteapi --template-file=aws/voteapi.yml --parameter-overrides ServiceName=voteapi ImageUrl=654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapi ContainerPort=3000 DesiredCount=1 MongoUri="mongodb+srv://USER:SECRET@voteapp-cluster-pg5mx.mongodb.net"
 ```
-
-## Mongo Atlas
-
-https://www.mongodb.com/cloud/atlas/pricing
-
-Select AWS us-east-1 (N. Virgina)
-
-Click the "Get Started Free" button. On the next page, make sure "M0" for free tier is selected. Name the cluster `voteapp`.
 
 
 
