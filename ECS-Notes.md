@@ -155,7 +155,7 @@ If you don't have Node installed, you can run the client using Docker:
 
 [MongoDB Atlas]: https://www.mongodb.com/cloud/atlas
 
-[Nathan]: https://twitter.com/nathankpeck ECS/EKS/Fargate Developer Advocate
+[Nathan]: https://twitter.com/nathankpeck
 
 [Nathan Peck's blog series]: https://medium.com/containers-on-aws/building-a-socket-io-chat-app-and-deploying-it-using-aws-fargate-86fd7cbce13f
 
