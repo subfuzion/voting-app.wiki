@@ -27,17 +27,13 @@ At the Repositories page, click the "Create repository" button and create a new 
 ![voteapp repo created](https://github.com/subfuzion/docker-voting-app-nodejs/blob/master/images/ecr-create-repo.png?raw=true)
 
 
-
 ### Get the ECR login for docker
 
-```
-$ aws ecr get-login --no-include-email --region us-east-1
-docker login -u AWS -p eyJwYXlsb2FkIjoicDRFMlQ5YVRWSlQwaFJMSWVSa0NKN01OSlpmNkxiR21OMURQeXFoZVl6QXdIQ2RTNk81c3JYZFBtUlhHTG5hZ2g1RDl6U...MH0= https://999999999999.dkr.ecr.us-east-1.amazonaws.com
-```
+As you can see from the previous image, steps 1 and 2 are required to ensure that you are logged into ECR. To make it easy to copy and paste, the steps are repeated below:
 
-2. Set ECR credentials for docker
+    $ aws ecr get-login --no-include-email --region us-east-1
 
-Copy-paste results for #1
+This command prints the `docker login` command for you with your credentials for logging into ECR. Copy and paste, then press enter to log in.
 
 3. Build an image
 
