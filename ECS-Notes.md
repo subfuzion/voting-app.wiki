@@ -11,11 +11,11 @@ The application architecture at a high level looks like this:
 
 ![Voting App diagram](https://raw.githubusercontent.com/subfuzion/docker-ucdavis-coursera/master/images/voting-app-architecture.png)
 
-Voter - the client console application used to cast votes and query voting results.
-Vote - the REST API to the back end. The voter application uses this API: when a vote is posted to the API, the service pushes it to a queue for subsequent, asynchronous processing; when a request is made for vote results, the service queries the database where votes are stored by workers processing the queue.
-Worker - watches the queue for votes and stores them in the database.
-Queue - the Redis service.
-Database - the MongoDB service.
+* **Voter** - the client console application used to cast votes and query voting results.
+* **Vote** - the REST API to the back end. The voter application uses this API: when a vote is posted to the API, the service pushes it to a queue for subsequent, asynchronous processing; when a request is made for vote results, the service queries the database where votes are stored by workers processing the queue.
+* **Worker** - watches the queue for votes and stores them in the database.
+* **Queue** - the Redis service.
+* **Database** - the MongoDB service.
 
 In addition to ECS, we will also leverage two other services for this version of the Voting App:
 [Amazon ElastiCache] for Redis for message queuing and [MongoDB Atlas] for data storage and queries.
