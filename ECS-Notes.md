@@ -35,6 +35,10 @@ As you can see from the previous image, steps 1 and 2 are required to ensure tha
 
 This command prints the `docker login` command for you with your credentials for logging into ECR. Copy and paste, then press enter to log in.
 
+    $ docker login -u AWS -p ...
+    Login Succeeded
+
+
 3. Build an image
 
 docker build -t voteapp:latest .
