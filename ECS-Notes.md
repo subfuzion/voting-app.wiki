@@ -26,19 +26,22 @@ deployment: [Amazon ElastiCache] for Redis for message queuing and [MongoDB Atla
 ### Application components
 
 #### Vote Client
-The console application is used to cast votes and query voting results.
+The console application communicates with the Vote API service to cast votes and query voting results.
 
 #### Vote API
-Container instances of this service host the REST API on the back end. The voter application uses this API: when a vote is posted to the API, the service pushes it to a queue for subsequent, asynchronous processing; when a request is made for vote results, the service queries the database where votes are stored by workers processing the queue.
+Container instances of this service host the REST API on the back end. When a vote is posted to the API,
+the service pushes it to a queue for subsequent, asynchronous processing by workers. When a request is
+made for vote results, the service queries the database where votes are stored by workers processing
+the queue.
 
 #### Worker
 Container Instances of this service watch the queue for votes and store them in the database.
 
 #### Queue
-The hosted Redis service.
+The hosted Redis service ([Amazon ElastiCache]).
 
 #### Database
-The hosted MongoDB service.
+The hosted MongoDB service ([MongoDB Atlas]).
 
 
 ## Tasks
