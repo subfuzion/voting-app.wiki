@@ -11,7 +11,7 @@ application, we will leverage a few [AWS CloudFormation] templates from [Nathan 
 (and you can find more in his [CloudFormation Templates for Fargate repo]), giving us the benefit
 of reusable infrastructure-as-code.
 
-The application architecture at a high level looks like this:
+The application comprises a number of services. At a high level, the architecture looks like this:
 
 ![Voting App diagram](https://raw.githubusercontent.com/subfuzion/docker-ucdavis-coursera/master/images/voting-app-arch-1.png)
 
@@ -33,7 +33,7 @@ The hosted MongoDB service.
 In addition to ECS, we will also leverage two other services for this version of the Voting App:
 [Amazon ElastiCache] for Redis for message queuing and [MongoDB Atlas] for data storage and queries. (Thanks, [Nathan], for making the suggestion to jump start things by using Atlas and for providing other feedback on this post!)
 
-By the end of this post the physical architecture will look like this:
+By the end of this post, the physical architecture of the application deployment will look like this:
 
 ![Voting App diagram](https://raw.githubusercontent.com/subfuzion/docker-ucdavis-coursera/master/images/voting-app-arch-2.png)
 
