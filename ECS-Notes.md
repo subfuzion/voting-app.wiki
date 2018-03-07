@@ -7,7 +7,8 @@ AWS ECS using [Fargate]. Fargate saves us the trouble of having to manage EC2 in
 we can focus on our application services by packaging them as Docker images and pushing them to the [Amazon Elastic Container Registry].
 
 To configure the task definitions for our containers as well as other resources to assemble the
-application, we will leverage [AWS CloudFormation] templates from [Nathan Peck's blog series].
+application, we will leverage a few [AWS CloudFormation] templates from [Nathan Peck's blog series]
+(and you can find more in his [CloudFormation Templates for Fargate repo]).
 
 The application architecture at a high level looks like this:
 
@@ -177,6 +178,8 @@ If you don't have Node installed, you can run the client using Docker:
 [Amazon ElastiCache]: https://aws.amazon.com/elasticache/
 
 [AWS CloudFormation]: https://aws.amazon.com/cloudformation
+
+[CloudFormation Templates for Fargate repo]: https://github.com/nathanpeck/aws-cloudformation-fargate
 
 [Docker]: https://docs.docker.com/install/
 
