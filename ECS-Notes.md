@@ -16,7 +16,7 @@ The application comprises a number of services. At a high level, the architectur
 ![Voting App diagram](https://raw.githubusercontent.com/subfuzion/docker-ucdavis-coursera/master/images/voting-app-arch-1.png)
 
 In addition to using Fargate and ECS, we will also leverage two other services for this particular
-deployment: Amazon ElastiCache] for Redis for message queuing and [MongoDB Atlas] for data storage and queries. By the end of this article, this is what our physical deployment will look like:
+deployment: [Amazon ElastiCache] for Redis for message queuing and [MongoDB Atlas] for data storage and queries. By the end of this article, this is what our physical deployment will look like:
 
 ![Voting App diagram](https://raw.githubusercontent.com/subfuzion/docker-ucdavis-coursera/master/images/voting-app-arch-2.png)
 
