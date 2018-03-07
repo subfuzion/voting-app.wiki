@@ -31,16 +31,17 @@ deployment: [Amazon ElastiCache] for Redis for message queuing and [MongoDB Atla
 ### Application components
 
 #### Vote Client
-The console application communicates with the Vote API service to cast votes and query voting results.
+The command-line [Vote Client] application communicates with the Vote API service to cast votes and query voting results.
 
 #### Vote API
-Container instances of this service host the REST API on the back end. When a vote is posted to the API,
-the service pushes it to a queue for subsequent, asynchronous processing by workers. When a request is
+Container instances of this service host the REST [Vote API] on the back end. When a vote is posted to the API, the service pushes it to a queue for subsequent, asynchronous processing by workers. When a request is
 made for vote results, the service queries the database where votes are stored by workers processing
-the queue.
+the queue. Service instances push votes to Redis using the Voting App's [queue package] and query MongoDB
+using the [database package].
 
 #### Worker
-Container Instances of this service watch the queue for votes and store them in the database.
+Container Instances of the [Vote Worker] service watch the queue for votes and store them in the database. Workers pop votes from Redis using the Voting App's [queue package] and store them in MongoDB using the 
+[database package].
 
 #### Queue
 The hosted Redis service ([Amazon ElastiCache]).
@@ -193,6 +194,8 @@ If you don't have Node installed, you can run the client using Docker:
 
 [CloudFormation Templates for Fargate repo]: https://github.com/nathanpeck/aws-cloudformation-fargate
 
+[database package]: https://github.com/subfuzion/docker-voting-app-nodejs/tree/master/src/database
+
 [Docker]: https://docs.docker.com/install/
 
 [Docker for Mac]: https://docs.docker.com/docker-for-mac/install/
@@ -207,5 +210,12 @@ If you don't have Node installed, you can run the client using Docker:
 
 [Nathan Peck's blog series]: https://medium.com/containers-on-aws/building-a-socket-io-chat-app-and-deploying-it-using-aws-fargate-86fd7cbce13f
 
-[Voting App]: https://github.com/subfuzion/docker-voting-app-nodejs
+[queue package]: https://github.com/subfuzion/docker-voting-app-nodejs/tree/master/src/queue
 
+[Vote API]: https://github.com/subfuzion/docker-voting-app-nodejs/tree/master/src/vote
+
+[Vote Client]: https://github.com/subfuzion/docker-voting-app-nodejs/tree/master/src/voter
+
+[Vote Worker]: https://github.com/subfuzion/docker-voting-app-nodejs/tree/master/src/worker
+
+[Voting App]: https://github.com/subfuzion/docker-voting-app-nodejs
