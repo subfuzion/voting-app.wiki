@@ -13,7 +13,7 @@ Fargate handle automated infrastructure provisioning and management for us.
 
 To configure the task definitions for our containers as well as other resources to assemble the
 application, we will leverage a few [AWS CloudFormation] templates from [Nathan Peck's blog series]
-(and you can find more in his [CloudFormation Templates for Fargate repo]). The use of templates
+(and you can find more in [Nathan Pecks's CloudFormation Templates for Fargate] repo). The use of templates
 gives us the benefit of reusable infrastructure-as-code, further fortifying an automation strategy.
 
 The application comprises a number of services. At a high level, the architecture looks like this:
@@ -201,11 +201,34 @@ If you don't have Node installed, you can run the client using Docker:
 
 [Nathan Peck] for taking time to review this article and for making the suggestion to jump start the demo by using [MongoDB Atlas].
 
-[amido/azure-vector-icons] for their very nice icons ([Creative Commons 1.0 license](https://raw.githubusercontent.com/amido/azure-vector-icons/master/LICENSE).
+[amido/azure-vector-icons] for their very nice icons ([Creative Commons 1.0 license](https://raw.githubusercontent.com/amido/azure-vector-icons/master/LICENSE)).
 
 
+## References
 
+[Amazon Elastic Container Registry]: https://aws.amazon.com/ecr/
 
+[Amazon ElastiCache]: https://aws.amazon.com/elasticache/
+
+[AWS CloudFormation]: https://aws.amazon.com/cloudformation
+
+[Nathan Pecks's CloudFormation Templates for Fargate]: https://github.com/nathanpeck/aws-cloudformation-fargate
+
+[Docker]: https://docs.docker.com/install/
+
+[Docker for Mac]: https://docs.docker.com/docker-for-mac/install/
+
+[Docker for Windows]
+
+[Fargate]
+
+[MongoDB Atlas]
+
+[Nathan Peck's blog series]
+
+[Voting App]
+
+-----
 
 [Amazon Elastic Container Registry]: https://aws.amazon.com/ecr/
 
@@ -215,7 +238,7 @@ If you don't have Node installed, you can run the client using Docker:
 
 [AWS CloudFormation]: https://aws.amazon.com/cloudformation
 
-[CloudFormation Templates for Fargate repo]: https://github.com/nathanpeck/aws-cloudformation-fargate
+[Nathan Pecks's CloudFormation Templates for Fargate]: https://github.com/nathanpeck/aws-cloudformation-fargate
 
 [database package]: https://github.com/subfuzion/docker-voting-app-nodejs/tree/master/src/database
 
