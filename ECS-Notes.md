@@ -60,7 +60,7 @@ the following administrative tasks. The beauty of Fargate technology is that you
 provision and manager a cluster of machines; instead, you will declare the topological relationships
 of your services and how you want them to perform.
 
-1. Setting up a MongoDB cluster with Atlas
+1. [Setting up a MongoDB cluster with Atlas](#1-setting-up-a-mongodb-cluster-with-atlas)
 2. Build our service images and push them to AWS ECS
 3. Deploy our basic stack using a CloudFormation template
 4. Deploy our Redis stack
