@@ -25,12 +25,7 @@ deployment: [Amazon ElastiCache] for Redis for message queuing and [MongoDB Atla
 
 ![Voting App diagram](https://raw.githubusercontent.com/subfuzion/docker-ucdavis-coursera/master/images/voting-app-arch-2.png)
 
-*Shout-out to [Nathan] for making the suggestion to jump start things by using Atlas and taking time to review this article!*
-
-
 ### Application components
-
-*Credit for icons:* [amido/azure-vector-icons]
 
 #### Vote Client
 
@@ -202,6 +197,15 @@ If you don't have Node installed, you can run the client using Docker:
     $ voter results
 
 
+## Credits
+
+[Nathan Peck] for taking time to review this article and for making the suggestion to jump start the demo by using [MongoDB Atlas].
+
+[amido/azure-vector-icons] for their very nice icons ([Creative Commons 1.0 license](https://raw.githubusercontent.com/amido/azure-vector-icons/master/LICENSE).
+
+
+
+
 
 [Amazon Elastic Container Registry]: https://aws.amazon.com/ecr/
 
@@ -225,7 +229,7 @@ If you don't have Node installed, you can run the client using Docker:
 
 [MongoDB Atlas]: https://www.mongodb.com/cloud/atlas
 
-[Nathan]: https://twitter.com/nathankpeck
+[Nathan Peck]: https://twitter.com/nathankpeck
 
 [Nathan Peck's blog series]: https://medium.com/containers-on-aws/building-a-socket-io-chat-app-and-deploying-it-using-aws-fargate-86fd7cbce13f
 
