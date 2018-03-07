@@ -2,7 +2,7 @@ AWS ECS DEMO
 
 ## Overview
 
-This post walks through deploying the Node.js version of the classic Docker [Voting App] to
+This article walks through deploying the Node.js version of the classic Docker [Voting App] to
 AWS ECS using [Fargate]. Fargate saves us the trouble of having to manage EC2 infrastructure; instead,
 we can focus on our application services by packaging them as Docker images and pushing them to the [Amazon Elastic Container Registry].
 
@@ -22,7 +22,7 @@ By the end of this article, this is what our physical deployment will look like:
 In addition to using Fargate and ECS, we will also leverage two other services for this particular
 deployment: Amazon ElastiCache] for Redis for message queuing and [MongoDB Atlas] for data storage and queries.
 
-*Shout-out to [Nathan] for making the suggestion to jump start things by using Atlas and taking time to review this post!*
+*Shout-out to [Nathan] for making the suggestion to jump start things by using Atlas and taking time to review this article!*
 
 
 ### Application components
