@@ -30,6 +30,8 @@ deployment: [Amazon ElastiCache] for Redis for message queuing and [MongoDB Atla
 
 ### Application components
 
+*Credit for icons:* [amido/azure-vector-icons]
+
 #### Vote Client
 
 ![Vote Client](https://raw.githubusercontent.com/subfuzion/docker-ucdavis-coursera/master/images/computer.png)
@@ -204,6 +206,8 @@ If you don't have Node installed, you can run the client using Docker:
 [Amazon Elastic Container Registry]: https://aws.amazon.com/ecr/
 
 [Amazon ElastiCache]: https://aws.amazon.com/elasticache/
+
+[amido/azure-vector-icons]: https://github.com/amido/azure-vector-icons
 
 [AWS CloudFormation]: https://aws.amazon.com/cloudformation
 
