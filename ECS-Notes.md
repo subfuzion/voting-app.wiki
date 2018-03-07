@@ -44,7 +44,7 @@ The hosted Redis service ([Amazon ElastiCache]).
 The hosted MongoDB service ([MongoDB Atlas]).
 
 
-## Tasks
+## What we will be doing
 
 You can follow the instructions for using Docker to run the full [Voting App] on your own computer.
 There is nothing you need to install except [Docker] itself, such as [Docker for Mac] and
@@ -60,14 +60,14 @@ the following administrative tasks. The beauty of Fargate technology is that you
 provision and manager a cluster of machines; instead, you will declare the topological relationships
 of your services and how you want them to perform.
 
-1. Create a MongoDB cluster using Atlas
+1. Setting up a MongoDB cluster with Atlas
 2. Build our service images and push them to AWS ECS
 3. Deploy our basic stack using a CloudFormation template
 4. Deploy our Redis stack
 5. Deploy our ECS voteapi and worker containers.
 6. Use the vote client app to cast a few votes and query the results.
 
-## Mongo Atlas
+## 1. Setting up a MongoDB cluster with Atlas
 
 Create a database.
 
