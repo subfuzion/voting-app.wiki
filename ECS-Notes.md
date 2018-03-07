@@ -31,22 +31,37 @@ deployment: [Amazon ElastiCache] for Redis for message queuing and [MongoDB Atla
 ### Application components
 
 #### Vote Client
+
+![Vote Client](https://raw.githubusercontent.com/subfuzion/docker-ucdavis-coursera/master/images/computer.png)
+
 The command-line [Vote Client] application communicates with the Vote API service to cast votes and query voting results.
 
 #### Vote API
+
+![Vote API](https://raw.githubusercontent.com/subfuzion/docker-ucdavis-coursera/master/images/api-management.png)
+
 Container instances of this service host the REST [Vote API] on the back end. When a vote is posted to the API, the service pushes it to a queue for subsequent, asynchronous processing by workers. When a request is
 made for vote results, the service queries the database where votes are stored by workers processing
 the queue. Service instances push votes to Redis using the Voting App's [queue package] and query MongoDB
 using the [database package].
 
 #### Worker
+
+![Vote Worker](https://raw.githubusercontent.com/subfuzion/docker-ucdavis-coursera/master/images/worker-role.png)
+
 Container Instances of the [Vote Worker] service watch the queue for votes and store them in the database. Workers pop votes from Redis using the Voting App's [queue package] and store them in MongoDB using the 
 [database package].
 
 #### Queue
+
+![Vote Queue](https://raw.githubusercontent.com/subfuzion/docker-ucdavis-coursera/master/images/queue.png)
+
 The hosted Redis service ([Amazon ElastiCache]).
 
 #### Database
+
+![Vote Database](https://raw.githubusercontent.com/subfuzion/docker-ucdavis-coursera/master/images/database-generic.png)
+
 The hosted MongoDB service ([MongoDB Atlas]).
 
 
