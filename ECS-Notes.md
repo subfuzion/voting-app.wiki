@@ -15,6 +15,16 @@ The application comprises a number of services. At a high level, the architectur
 
 ![Voting App diagram](https://raw.githubusercontent.com/subfuzion/docker-ucdavis-coursera/master/images/voting-app-arch-1.png)
 
+By the end of this article, this is what our physical deployment will look like:
+
+![Voting App diagram](https://raw.githubusercontent.com/subfuzion/docker-ucdavis-coursera/master/images/voting-app-arch-2.png)
+
+In addition to using Fargate and ECS, we will also leverage two other services for this particular
+deployment: Amazon ElastiCache] for Redis for message queuing and [MongoDB Atlas] for data storage and queries. (Thanks again to [Nathan] for making the suggestion to jump start things by using Atlas and for providing other feedback on this post!)
+
+
+### Application components
+
 #### Vote Client
 The console application is used to cast votes and query voting results.
 
@@ -29,13 +39,6 @@ The hosted Redis service.
 
 #### Database
 The hosted MongoDB service.
-
-In addition to ECS, we will also leverage two other services for this version of the Voting App:
-[Amazon ElastiCache] for Redis for message queuing and [MongoDB Atlas] for data storage and queries. (Thanks, [Nathan], for making the suggestion to jump start things by using Atlas and for providing other feedback on this post!)
-
-By the end of this post, the physical architecture of the application deployment will look like this:
-
-![Voting App diagram](https://raw.githubusercontent.com/subfuzion/docker-ucdavis-coursera/master/images/voting-app-arch-2.png)
 
 
 ## Tasks
