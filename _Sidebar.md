@@ -1,7 +1,5 @@
 [[Home]]
 
-**Course**
-
 [[Course Modules]]
   * [[Module 1 | Course-Modules#module-1]]
   * [[Module 2 | Course-Modules#module-2]]
