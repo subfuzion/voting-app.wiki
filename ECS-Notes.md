@@ -64,9 +64,10 @@ The hosted MongoDB service ([MongoDB Atlas]).
 
 ## What we will be doing
 
-You can follow the instructions for using Docker to run the full [Voting App] on your own computer.
-There is nothing you need to install except [Docker] itself, such as [Docker for Mac] and
-[Docker for Windows].
+We will be deploying the application to the cloud.
+
+If you want to, you can try running the [Voting App] on your own computer first. There is nothing
+you need to install except [Docker] itself, such as [Docker for Mac] and [Docker for Windows].
 
 That's the beauty of Docker container technology: you don't need to
 install Node.js, Redis, or MongoDB at all, let alone the specific versions needed for this
