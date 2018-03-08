@@ -3,7 +3,7 @@
 This article walks through deploying the Node.js version of the classic Docker [Voting App] to
 AWS ECS using [Fargate].
 
-The Voting App consists of a number of backend services, and the nice thing about using
+The Voting App consists of a number of backend services, and the clever thing about using
 Fargate is that it saves us the trouble of having to manage EC2 infrastructure. Rather than focusing
 on deployment at the (EC2) machine level, we can focus on our application topology by packaging our
 services as Docker images, pushing them to the [Amazon Elastic Container Registry], and letting
