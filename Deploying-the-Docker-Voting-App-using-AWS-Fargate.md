@@ -167,9 +167,7 @@ aws cloudformation deploy --stack-name redis --template-file=aws/redis.yml
 Deploy the worker stack. Replace USER and SECRET with the mongo user and secret for the Atlas database.
 
 > **Important Note**: Passing confidential information like `SECRET` in plaintext is **not** a good practice.
-For AWS, we would want to use the [Key Management Service] to generate a [data key] that we would then
-use to encrypt the secret. In the service implementation we would use the AWS SDK (for Node.js in this
-case) to decrypt the secret on the backend. This is beyond the scope of this article, but we will examine this approach in detail in a future post.
+For an AWS deployment, we would want to use the [AWS Key Management Service] to generate a [data key] that we would then use to encrypt the secret. In the service implementation we would use the AWS SDK (for Node.js in this case) to decrypt the secret on the backend. This is beyond the scope of this article, but we will examine this approach in detail in a future post.
 
 ```
 aws cloudformation deploy --stack-name worker --template-file=aws/worker.yml --parameter-overrides ServiceName=worker ImageUrl=654814900965.dkr.ecr.us-east-1.amazonaws.com/worker:latest DesiredCount=1 MongoUri="mongodb+srv://USER:SECRET@voteapp-cluster-pg5mx.mongodb.net"
@@ -213,7 +211,7 @@ have the necessary version. You can simply run the client using Docker:
 
 ## Credits
 
-[Nathan Peck] for taking time to review this article and for making the suggestion to jump start the demo by using [MongoDB Atlas].
+[Nathan Peck] for taking time to review the article and making the suggestions to jump start the demo by using [MongoDB Atlas] as well as to consider using [AWS Key Management Service] to protect secrets.
 
 [amido/azure-vector-icons] for their very nice icons ([Creative Commons 1.0 license](https://raw.githubusercontent.com/amido/azure-vector-icons/master/LICENSE)).
 
@@ -226,7 +224,7 @@ have the necessary version. You can simply run the client using Docker:
 
 [AWS CloudFormation]
 
-[Key Management Service]
+[AWS Key Management Service]
 
 [Nathan Pecks's CloudFormation Templates for Fargate]
 
@@ -254,6 +252,8 @@ have the necessary version. You can simply run the client using Docker:
 
 [AWS CloudFormation]: https://aws.amazon.com/cloudformation
 
+[AWS Key Management Service]: https://aws.amazon.com/kms/
+
 [Nathan Pecks's CloudFormation Templates for Fargate]: https://github.com/nathanpeck/aws-cloudformation-fargate
 
 [data key]: https://docs.aws.amazon.com/kms/latest/developerguide/concepts.html#data-keys
@@ -267,8 +267,6 @@ have the necessary version. You can simply run the client using Docker:
 [Docker for Windows]: https://docs.docker.com/docker-for-windows/install/
 
 [Fargate]: https://aws.amazon.com/fargate/
-
-[Key Management Service]: https://aws.amazon.com/kms/
 
 [MongoDB Atlas]: https://www.mongodb.com/cloud/atlas
 
