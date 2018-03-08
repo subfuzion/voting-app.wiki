@@ -84,11 +84,11 @@ Therefore, we will walk through the following administrative tasks that will nee
 to jump start the application.
 
 1. [Set up a MongoDB cluster with Atlas](#1-setting-up-a-mongodb-cluster-with-atlas)
-2. Build our service images and push them to AWS ECR
-3. Deploy our basic stack using a CloudFormation template
-4. Deploy our Redis stack using a CloudFormation template
-5. Deploy our ECS vote api and worker stacks using CloudFormation templates for Fargate
-6. Use the voter command-line client to cast a few votes and query the results
+2. [Build our service images and push them to AWS ECR](https://github.com/subfuzion/docker-voting-app-nodejs/wiki/ECS-Notes#2-build-our-service-images-and-push-them-to-aws-ecr)
+3. [Deploy our basic stack using a CloudFormation template](https://github.com/subfuzion/docker-voting-app-nodejs/wiki/ECS-Notes#3-deploy-our-basic-stack-using-a-cloudformation-template)
+4. [Deploy our Redis stack using a CloudFormation template](https://github.com/subfuzion/docker-voting-app-nodejs/wiki/ECS-Notes#4-deploy-our-redis-stack-using-a-cloudformation-template)
+5. [Deploy our ECS vote api and worker stacks using CloudFormation templates for Fargate](https://github.com/subfuzion/docker-voting-app-nodejs/wiki/ECS-Notes#5-deploy-our-ecs-vote-api-and-worker-stacks-using-cloudformation-templates-for-fargate)
+6. [Use the voter command-line client to cast a few votes and query the results](https://github.com/subfuzion/docker-voting-app-nodejs/wiki/ECS-Notes#6-use-the-voter-command-line-client-to-cast-a-few-votes-and-query-the-results)
 
 ## 1. Set up a MongoDB cluster with Atlas
 
