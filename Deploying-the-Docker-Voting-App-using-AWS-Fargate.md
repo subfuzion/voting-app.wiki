@@ -91,7 +91,8 @@ to jump start the application.
 ## 1. Set up a MongoDB cluster with Atlas
 
 In keeping with the theme of this article, we want to avoid provisioning machine infrastructure for our services, and that includes our database. (In a future article, we will explore Amazon's fully managed
-database services using [Amazon DynamoDB] and [Amazon Relational Database Service].)
+database services, [Amazon Relational Database Service]; the work to define the SQL schema for MySQL
+is currently here in this [gist](https://gist.github.com/subfuzion/f8c66c8aac9e7f73ad773a8605540db5).)
 
 To be able to this with the Voting App's current database, we will use a hosted Database-as-a-Service,
 [MongoDB Atlas], provided by MongoDB, Inc. The main disadvantage of this approach is that we need to create
