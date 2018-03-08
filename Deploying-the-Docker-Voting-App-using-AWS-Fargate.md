@@ -211,7 +211,7 @@ have the necessary version. You can simply run the client using Docker:
 
 ## Credits
 
-[Nathan Peck] for taking time to review the article and making the suggestions to jump start the demo by using [MongoDB Atlas] as well as to consider using [AWS Key Management Service] to protect secrets.
+[Nathan Peck] for taking time to review the article, making the suggestions to jump start the demo by using [MongoDB Atlas], suggesting [AWS Key Management Service] to protect secrets, and for sharing his CloudFormation templates.
 
 [amido/azure-vector-icons] for their very nice icons ([Creative Commons 1.0 license](https://raw.githubusercontent.com/amido/azure-vector-icons/master/LICENSE)).
 
