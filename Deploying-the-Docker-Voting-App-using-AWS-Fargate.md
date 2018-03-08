@@ -166,7 +166,7 @@ aws cloudformation deploy --stack-name redis --template-file=aws/redis.yml
 
 Deploy the worker stack. Replace USER and SECRET with the mongo user and secret for the Atlas database.
 
-> Important Note: Passing confidential information like SECRET in plaintext is *not* a good practice.
+> **Important Note**: Passing confidential information like SECRET in plaintext is **not** a good practice.
 For AWS, we would want to use the [Key Management Service] to generate a [data key] that we would then
 use to encrypt the secret. In the service implementation we would use the AWS SDK (for Node.js in this
 case) to decrypt the secret on the backend. This is beyond the scope of this article, but we will examine this approach in detail in a subsequent article.
