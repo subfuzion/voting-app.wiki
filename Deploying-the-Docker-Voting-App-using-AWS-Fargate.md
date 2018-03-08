@@ -90,6 +90,16 @@ to jump start the application.
 
 ## 1. Set up a MongoDB cluster with Atlas
 
+In keeping with the theme of this article, we want to avoid provisioning machine infrastructure for our services, and that includes our database. (In a future article, we will explore Amazon's fully managed
+database services using [Amazon DynamoDB] and [Amazon Relational Database Service].)
+
+To be able to this with the Voting App's current database, we will use a hosted Database-as-a-Service,
+[MongoDB Atlas], provided by MongoDB, Inc. The main disadvantage of this approach is that we need to create
+an account with a third-party Database-as-a-Service provider with separate billing and security management.
+On the other hand, Atlas does manage the database cluster for us and stores it in the same region in AWS
+infrastructure as the rest of our services. This is a neat approach that gets us up and running with
+minimal friction and excellent performance.
+
 Create a database.
 
 https://www.mongodb.com/cloud/atlas/pricing
@@ -218,6 +228,10 @@ have the necessary version. You can simply run the client using Docker:
 
 ## References
 
+[Amazon DynamoDB]
+
+[Amazon Relational Database Service]
+
 [Amazon Elastic Container Registry]
 
 [Amazon ElastiCache]
@@ -243,6 +257,10 @@ have the necessary version. You can simply run the client using Docker:
 [Voting App]
 
 -----
+
+[Amazon DynamoDB]: https://aws.amazon.com/dynamodb/
+
+[Amazon Relational Database Service]: https://aws.amazon.com/rds
 
 [Amazon Elastic Container Registry]: https://aws.amazon.com/ecr/
 
