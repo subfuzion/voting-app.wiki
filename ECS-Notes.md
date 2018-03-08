@@ -83,14 +83,14 @@ case, the intention for this article is to understand the process of deploying t
 Therefore, we will walk through the following administrative tasks that will need to be performed
 to jump start the application.
 
-1. [Setting up a MongoDB cluster with Atlas](#1-setting-up-a-mongodb-cluster-with-atlas)
+1. [Set up a MongoDB cluster with Atlas](#1-setting-up-a-mongodb-cluster-with-atlas)
 2. Build our service images and push them to AWS ECS
 3. Deploy our basic stack using a CloudFormation template
 4. Deploy our Redis stack
 5. Deploy our ECS voteapi and worker containers.
 6. Use the vote client app to cast a few votes and query the results.
 
-## 1. Setting up a MongoDB cluster with Atlas
+## 1. Set up a MongoDB cluster with Atlas
 
 Create a database.
 
