@@ -66,10 +66,10 @@ We will deploy the Voting App to the cloud using a combination of AWS ECS, Amazo
 and Atlas MongoDB to host our services. We will build and push our service images to Amazon ECR, use CloudFormation templates with Fargate to start our containers and wire up Redis, and then test
 the application with the command-line client app.
 
-If you want to, you can try running the [Voting App] on your own computer first. There is nothing
+> If you want to, you can try running the [Voting App] on your own computer first. There is nothing
 you need to install except [Docker] itself, such as [Docker for Mac] and [Docker for Windows].
-
-That's the elegance of Docker container technology: you don't need to install Node.js, Redis, or MongoDB
+>
+> This is the elegance of Docker container technology! You don't need to install Node.js, Redis, or MongoDB
 at all, let alone the specific versions needed for this application to work, just so you can test drive
 the application (or hack on it if you want to clone the [Voting App] repo).
 
