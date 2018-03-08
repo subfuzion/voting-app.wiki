@@ -64,20 +64,24 @@ The hosted MongoDB service ([MongoDB Atlas]).
 
 ## What we will be doing
 
-We will be deploying the application to the cloud.
+We will deploy the Voting App to the cloud using a combination of AWS ECS, Amazon ElastiCache,
+and Atlas MongoDB to host our services. We will build and push our service images to Amazon ECR, use CloudFormation templates with Fargate to start our containers and wire up Redis, and then test
+the application with the command-line client app.
 
 If you want to, you can try running the [Voting App] on your own computer first. There is nothing
 you need to install except [Docker] itself, such as [Docker for Mac] and [Docker for Windows].
 
-That's the beauty of Docker container technology: you don't need to
-install Node.js, Redis, or MongoDB at all, let alone the specific versions needed for this
-application to work, just so you can test drive the application (or hack on it if you want to
-clone the [Voting App] repo).
+That's the elegance of Docker container technology: you don't need to install Node.js, Redis, or MongoDB
+at all, let alone the specific versions needed for this application to work, just so you can test drive
+the application (or hack on it if you want to clone the [Voting App] repo).
 
-To deploy the application to the cloud and leverage Amazon's Elastic Container Service, we will perform
-the following administrative tasks. The beauty of Fargate technology is that you don't need to
-provision and manager a cluster of machines; instead, you will declare the topological relationships
-of your services and how you want them to perform.
+The elegance of Fargate technology is that you don't need to provision and manage a cluster of machines;
+instead, you will declare the topological relationships and desired performance characteristics of your application services.
+
+Nevertheless, at this stage, we don't have a fully automated delivery pipeline yet, and in any
+case, the intention for this article is to understand the process of deploying the application.
+Therefore, we will walk through the following administrative tasks that will need to be performed
+to jump start the application.
 
 1. [Setting up a MongoDB cluster with Atlas](#1-setting-up-a-mongodb-cluster-with-atlas)
 2. Build our service images and push them to AWS ECS
