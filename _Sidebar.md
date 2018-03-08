@@ -1,6 +1,6 @@
 [[Home]]
 
-#### Course
+**Course**
 
 [[Course Modules]]
   * [[Module 1 | Course-Modules#module-1]]
@@ -10,6 +10,6 @@
 
 [[Final Project]]
 
-#### Cloud Deployment
+**Cloud Deployment**
 
-[[Deploying the Docker Voting App using AWS Fargate]]
+[[AWS ECS using Fargate | Deploying the Docker Voting App using AWS Fargate]]
