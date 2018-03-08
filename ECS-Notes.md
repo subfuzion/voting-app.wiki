@@ -211,17 +211,17 @@ If you don't have Node installed, you can run the client using Docker:
 
 ## References
 
-[Amazon Elastic Container Registry]: https://aws.amazon.com/ecr/
+[Amazon Elastic Container Registry]
 
-[Amazon ElastiCache]: https://aws.amazon.com/elasticache/
+[Amazon ElastiCache]
 
-[AWS CloudFormation]: https://aws.amazon.com/cloudformation
+[AWS CloudFormation]
 
-[Nathan Pecks's CloudFormation Templates for Fargate]: https://github.com/nathanpeck/aws-cloudformation-fargate
+[Nathan Pecks's CloudFormation Templates for Fargate]
 
-[Docker]: https://docs.docker.com/install/
+[Docker]
 
-[Docker for Mac]: https://docs.docker.com/docker-for-mac/install/
+[Docker for Mac]
 
 [Docker for Windows]
 
