@@ -84,11 +84,11 @@ Therefore, we will walk through the following administrative tasks that will nee
 to jump start the application.
 
 1. [Set up a MongoDB cluster with Atlas](#1-setting-up-a-mongodb-cluster-with-atlas)
-2. Build our service images and push them to AWS ECS
+2. Build our service images and push them to AWS ECR
 3. Deploy our basic stack using a CloudFormation template
-4. Deploy our Redis stack
-5. Deploy our ECS voteapi and worker containers.
-6. Use the vote client app to cast a few votes and query the results.
+4. Deploy our Redis stack using a CloudFormation template
+5. Deploy our ECS vote api and worker stacks using CloudFormation templates for Fargate
+6. Use the voter command-line client to cast a few votes and query the results
 
 ## 1. Set up a MongoDB cluster with Atlas
 
@@ -101,7 +101,7 @@ Select AWS us-east-1 (N. Virgina)
 Click the "Get Started Free" button. On the next page, make sure "M0" for free tier is selected. Name the cluster `voteapp`.
 
 
-## Create a repo for the app on AWS ECR
+## 2. Build our service images and push them to AWS ECR
 
 Go to the [ECS Repositories page](https://console.aws.amazon.com/ecs/home?region=us-east-1#/repositories).
 
@@ -115,7 +115,7 @@ At the Repositories page, click the "Create repository" button and create a new 
 ![voteapp repo created](https://github.com/subfuzion/docker-voting-app-nodejs/blob/master/images/ecr-create-repo.png?raw=true)
 
 
-## Get the ECR login for docker
+### Get the ECR login for docker
 
 As you can see from the previous image, steps 1 and 2 are required to ensure that you are logged into ECR. To make it easy to copy and paste, the steps are repeated below:
 
@@ -126,80 +126,86 @@ This command prints the `docker login` command for you with your credentials for
     $ docker login -u AWS -p ...
     Login Succeeded
 
-## Create the voteapp cluster
 
-The following command will create the initial stack with the essential cluster resources (security groups, roles, http load balancer, etc.).
-
-    $ aws cloudformation deploy --stack-name=voteapp --template-file=aws/cluster.yml --capabilities=CAPABILITY_IAM
-
-
-## Build the app images and push to the `voteapp` repo.
+### Build the api and worker service images and push to the `voteapp` ECR repo
 
 Save the repo root in an environment variable for the next steps.
 
     $ VOTEAPP_ROOT=$PWD
 
-### Build the worker service image
+Build and push the worker service image
 
     $ cd $VOTEAPP_ROOT/src/worker
     $ docker build -t worker .
     $ docker tag worker 654814900965.dkr.ecr.us-east-1.amazonaws.com/worker
     $ docker push 654814900965.dkr.ecr.us-east-1.amazonaws.com/worker
 
-### Build the voteapi service image
+Build and push the vote api service image
 
     $ cd $VOTEAPP_ROOT/src/vote
     $ docker build -t voteapi .
     $ docker tag voteapi 654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapi
     $ docker push 654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapi
 
-## Deploy database stack
+## 3. Deploy our basic stack using a CloudFormation template
 
-SKIP this step for now.
+The following command will create the initial stack with the essential cluster resources (security groups, roles, http load balancer, etc.).
 
-```
-aws cloudformation deploy --stack-name mongo --template-file=aws/mongo.yml
-```
+    $ aws cloudformation deploy --stack-name=voteapp --template-file=aws/cluster.yml --capabilities=CAPABILITY_IAM
 
-## Deploy queue stack
+Once the stack is deployed, we need to note the public address. Store it in a shell variable to
+use later when we supply it to the client.
+
+    $ VOTEAPI=http://votea-Publi-HITZXMI6PWK9-1460364739.us-east-1.elb.amazonaws.com
+
+## 4. Deploy our Redis stack using a CloudFormation template
 
 ```
 aws cloudformation deploy --stack-name redis --template-file=aws/redis.yml
 ```
 
-## Deploy worker stack
+## 5. Deploy our ECS vote api and worker stacks using CloudFormation templates for Fargate
 
-Replace USER and SECRET with the mongo user and secret for your Atlas database.
+Deploy the worker stack. Replace USER and SECRET with the mongo user and secret for the Atlas database.
 
 ```
 aws cloudformation deploy --stack-name worker --template-file=aws/worker.yml --parameter-overrides ServiceName=worker ImageUrl=654814900965.dkr.ecr.us-east-1.amazonaws.com/worker:latest DesiredCount=1 MongoUri="mongodb+srv://USER:SECRET@voteapp-cluster-pg5mx.mongodb.net"
 ```
 
-## Deploy voteapi stack
+Deploy vote api stack. Replace USER and SECRET with the mongo user and secret for the Atlas database.
 
 ```
 aws cloudformation deploy --stack-name voteapi --template-file=aws/voteapi.yml --parameter-overrides ServiceName=voteapi ImageUrl=654814900965.dkr.ecr.us-east-1.amazonaws.com/voteapi:latest ContainerPort=3000 DesiredCount=1 MongoUri="mongodb+srv://USER:SECRET@voteapp-cluster-pg5mx.mongodb.net"
 ```
 
-## Try it out
+## 6. Use the voter command-line client to cast a few votes and query the results
+
+We will need to use the VOTEAPI shell variable we set in Step #3.
+
+If you have the supported versions of Node and Yarn installed on your system, you can run the client
+as shown here:
 
     $ cd $VOTEAPP_ROOT/src/voter
+    $ yarn
 
-    $ VOTE_API_URI=http://votea-Publi-HITZXMI6PWK9-1460364739.us-east-1.elb.amazonaws.com npm start vote
+    $ VOTE_API_URI=$VOTEAPI npm start vote
     ? What do you like better? cats
 
-    $ VOTE_API_URI=http://votea-Publi-HITZXMI6PWK9-1460364739.us-east-1.elb.amazonaws.com npm start results
+    $ VOTE_API_URI=$VOTEAPI npm start results
     Total votes -> cats: 1, dogs: 0 ... CATS WIN!
 
 
-If you don't have Node installed, you can run the client using Docker:
+But perhaps you don't have Node or Yarn installed, or you don't want to worry about ensuring you
+have the necessary version. You can simply run the client using Docker:
 
     $ cd $VOTEAPP_ROOT/src/voter
     $ docker build -t voter .
-    $ alias voter='docker run -it --rm -e VOTE_API_URI=http://votea-Publi-HITZXMI6PWK9-1460364739.us-east-1.elb.amazonaws.com voter'
+    $ alias voter='docker run -it --rm -e VOTE_API_URI=$VOTEAPI voter'
 
     $ voter vote
     $ voter results
+
+## Takeaway
 
 
 ## Credits
