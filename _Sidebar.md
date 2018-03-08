@@ -7,3 +7,5 @@
   * [[Module 4 | Course-Modules#module-4]]
 
 [[Final Project]]
+
+[[Deploying the Docker Voting App using AWS Fargate]]
