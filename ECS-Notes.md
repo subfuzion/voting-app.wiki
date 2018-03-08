@@ -1,5 +1,3 @@
-AWS ECS DEMO
-
 ## Overview
 
 This article walks through deploying the Node.js version of the classic Docker [Voting App] to
