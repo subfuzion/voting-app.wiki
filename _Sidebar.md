@@ -10,6 +10,6 @@
 
 [[Final Project]]
 
-**Cloud Deployment**
+**Cloud Deployment Recipes**
 
 [[AWS ECS using Fargate | Deploying the Docker Voting App using AWS Fargate]]
