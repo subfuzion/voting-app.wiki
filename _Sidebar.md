@@ -8,7 +8,7 @@
 
 [[Final Project]]
 
-**Recipes**
+**How-to**
 
 [[Start the Voting App step-by-step]]
 
@@ -16,4 +16,4 @@
 
 [[Start the Voting App with Docker Swarm]]
 
-[[AWS ECS using Fargate | Deploying the Docker Voting App using AWS Fargate]]
+[[Deploy the Docker Voting App to AWS ECS with Fargate]]
