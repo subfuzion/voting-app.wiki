@@ -21,8 +21,5 @@ Total votes -> cats: 4, dogs: 0 ... CATS WIN!
 
 When you are finished:
 
-    # remove the voter CLI container
-    $ docker rm voter
-
-    # remove the stack
+    # remove the stack (if you're in the terminal running the stack, first press ctrl-c)
     $ docker-compose -f docker-compose.yml rm -f
