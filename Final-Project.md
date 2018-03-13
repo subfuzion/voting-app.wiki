@@ -6,7 +6,10 @@ ability to handle fairly sophisticated, real-world devops tasks using Docker.
 
 ## Assessor
 
-The assessor is an additional service of this project. It must be started in order
+The `assessor` will be used for evaluating the performance of the Voting App
+running under Docker as part of course verification
+
+The assessor is an additional service in this project. It must be started in order
 to monitor and evaluate the performance of the application and assess success in
 achieving various tasks.
 
@@ -94,3 +97,10 @@ Specific tasks:
 * View service logs.
 * Restart services.
 * Stop services.
+
+## How the assessor works
+
+The assessor will evaluate performance primarily by monitoring
+the logs of each service for patterns that must be matched to indicate success.
+Once implemented, the assessor will produce a report when it completes an
+evaluation or when the evaluation times out. 
