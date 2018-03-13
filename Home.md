@@ -4,4 +4,4 @@ in [[Course Modules]].
 
 Recipes will be provided for deploying the Voting App into various public
 cloud environments. The first recipe shows how to deploy to
-[[AWS ECS using Fargate | Deploying the Docker Voting App using AWS Fargate]].
+[[AWS ECS using Fargate | Deploy the Docker Voting App to AWS ECS with Fargate]].
