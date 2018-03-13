@@ -27,9 +27,6 @@ Total votes -> cats: 1, dogs: 0 ... CATS WIN!
 
 When you are finished:
 
-    # remove the voter CLI container
-    $ docker rm voter
-
     # remove the stack
     $ docker stack rm vote
 
