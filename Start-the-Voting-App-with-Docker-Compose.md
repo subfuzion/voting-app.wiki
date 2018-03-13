@@ -1,11 +1,11 @@
-Run in this directory:
+Run the following command from the root directory of the repo:
 
     $ docker-compose up
 
 You can test it with the `voter` CLI:
 
 ```
-$ docker run -it --rm --network=host subfuzion/voter vote
+$ docker run -it --rm --network=host --name=voter subfuzion/voter vote
 ? What do you like better? (Use arrow keys)
   (quit)
 ❯ cats
@@ -15,12 +15,14 @@ $ docker run -it --rm --network=host subfuzion/voter vote
 You can print voting results:
 
 ```
-$ docker run -it --rm --network=host subfuzion/voter results
+$ docker run -it --rm --network=host --name=voter subfuzion/voter results
 Total votes -> cats: 4, dogs: 0 ... CATS WIN!
 ```
 
 When you are finished:
 
-Press `Ctrl-C` to stop the stack, then enter:
+    # remove the voter CLI container
+    $ docker rm voter
 
+    # remove the stack
     $ docker-compose -f docker-compose.yml rm -f
