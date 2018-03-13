@@ -10,7 +10,7 @@
 
 **How-to**
 
-[[Start the Voting App step-by-step]]
+[[Start the Voting App Manually]]
 
 [[Start the Voting App with Docker Compose]]
 
