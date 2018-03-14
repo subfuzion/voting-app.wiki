@@ -1,7 +1,7 @@
 ## Overview
 
 This article walks through deploying the Node.js version of the classic Docker [Voting App] to
-AWS ECS using [Fargate].
+[AWS ECS] using [Fargate].
 
 The Voting App consists of a number of backend services, and the clever thing about using
 Fargate is that it saves us the trouble of having to manage EC2 infrastructure. Rather than focusing
@@ -270,6 +270,8 @@ have the necessary version. You can simply run the client using Docker:
 [amido/azure-vector-icons]: https://github.com/amido/azure-vector-icons
 
 [AWS CloudFormation]: https://aws.amazon.com/cloudformation
+
+[AWS ECS]: https://aws.amazon.com/ecs/
 
 [AWS Key Management Service]: https://aws.amazon.com/kms/
 
