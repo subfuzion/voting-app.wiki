@@ -69,12 +69,11 @@ the application with the command-line client app.
 > If you want to, you can try running the [Voting App] on your own computer first. There is nothing
 you need to install except [Docker] itself, such as [Docker for Mac] and [Docker for Windows].
 >
-> This is the elegance of Docker container technology! You don't need to install Node.js, Redis, or MongoDB
+> This is the beauty of Docker container technology! You don't need to install Node.js, Redis, or MongoDB
 at all, let alone the specific versions needed for this application to work, just so you can test drive
 the application (or hack on it if you want to clone the [Voting App] repo).
 
-The elegance of Fargate technology is that you don't need to provision and manage a cluster of machines;
-instead, you will declare the topological relationships and desired performance characteristics of your application services.
+The awesome thing about Fargate technology is that you don't need to provision and manage a cluster of machines; instead, you will declare the topological relationships and desired performance characteristics of your application services.
 
 Nevertheless, at this stage, we don't have a fully automated delivery pipeline yet, and in any
 case, the intention for this article is to understand the process of deploying the application.
