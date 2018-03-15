@@ -1,3 +1,5 @@
+This article is also available as a [blog post](https://medium.com/@tonypujals/deploy-the-voting-app-to-aws-ecs-with-fargate-cb75f226408f)
+
 ## Overview
 
 This article walks through deploying the Node.js version of the classic Docker [Voting App] to
