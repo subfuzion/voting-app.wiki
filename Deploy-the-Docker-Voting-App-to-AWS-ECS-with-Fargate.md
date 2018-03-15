@@ -1,4 +1,4 @@
-This article is also available as a [blog post](https://medium.com/@tonypujals/deploy-the-voting-app-to-aws-ecs-with-fargate-cb75f226408f)
+This article is also available as a [blog post](https://medium.com/@tonypujals/deploy-the-voting-app-to-aws-ecs-with-fargate-cb75f226408f).
 
 ## Overview
 
