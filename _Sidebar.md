@@ -10,6 +10,8 @@
 
 **How-to**
 
+[Docker Voting App presentation](https://docs.google.com/presentation/d/1FLDaRlQOy2cXcudR8322pUjW5s-eJkHkX6w12mDWiiY/edit?usp=sharing)
+
 [[Start the Voting App Manually]]
 
 [[Start the Voting App with Docker Compose]]
